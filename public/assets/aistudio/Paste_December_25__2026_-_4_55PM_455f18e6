@@ -1,0 +1,1204 @@
+COMPLETE CITY-BUILDER INFRASTRUCTURE MASTER CATALOGUE
+
+One combined reference for your city-builder game, bringing together infrastructure concepts from TheoTown, SimCity BuildIt, BuildCity.io and Citybound, expanded into a much larger system of your own.
+
+This is designed as a copyable game-development specification, not a claim that every item exists in all four reference games. TheoTown is particularly useful for road, bus, rail, airport and regional transport ideas; SimCity BuildIt adds avenues, streetcars, services, landmarks and themed regions; BuildCity demonstrates interconnected power, water, sewage, public services and land-value systems; Citybound is a useful reference for more detailed traffic and city simulation. Predy Games Electronic Arts Free 3D Browser City Builder Game GitHub
+
+0. Global design and balancing rules
+
+Use these as the shared measurement system throughout the catalogue.
+
+Measurement	Proposed game value
+1 map tile	10 m × 10 m
+Basic road lane	3–3.5 m wide
+Sidewalk	1.5–4 m wide
+Small building footprint	1×1 tiles
+Medium building footprint	2×2 tiles
+Large building footprint	3×3 to 5×5 tiles
+Construction currency	Credits (C)
+Maintenance	Credits per game month
+Power	kW / MW
+Water	m³ per day
+Wastewater	m³ per day
+Passenger capacity	Passengers per hour
+Road capacity	Vehicles per hour, simplified game-wide throughput
+
+Important: All costs, capacities, speeds, service radii and lifespans below are proposed balancing values. They are starting points for your simulation, not verified real-world engineering specifications or exact values from the four reference games.
+
+Visual design rule
+
+Every infrastructure asset should have separate visual and gameplay upgrade paths:
+
+* Basic: inexpensive, practical, simple materials and limited capacity.
+* Improved: better equipment, greater capacity and more durable materials.
+* Advanced: automated controls, efficient systems and improved performance.
+* Premium: impressive design, high-quality finishes and strong visual identity.
+* Futuristic: smart systems, advanced materials, automation and distinctive architecture.
+
+A beautiful building should not automatically be more powerful. A small, ugly industrial facility may outperform a beautiful landmark in electricity generation, for example.
+
+1. ROADS AND STREET NETWORK
+
+Roads should connect buildings, transport networks, emergency services, utilities, industrial facilities and districts.
+
+1. Basic dirt road
+
+Purpose: Starter access for rural settlements, farms, small communities and undeveloped areas.
+
+Proposed specifications: 4–6 m wide; 1–2 lanes; 20–35 km/h; 100–250 vehicles/hour; 10–20 C per metre; very low maintenance; 5–10 year basic lifespan.
+
+Appearance: Uneven tan or brown earth, irregular edges, occasional stones, visible tyre grooves and small grass patches. Buildings close to it should gradually become dusty.
+
+Visual variants: Dry desert track, tropical red-earth road, countryside dirt lane, forest road, muddy seasonal road, stony mountain track, farm access route and rural settlement road.
+
+Upgrades: Compacted soil, gravel reinforcement, drainage channels, paved surface.
+
+Gameplay effects: Cheapest access, but creates dust, becomes slower during rain and may restrict heavy vehicles.
+
+2. Gravel road
+
+Purpose: Rural roads, developing residential areas and low-density industrial access.
+
+Specifications: 5–7 m; 1–2 lanes; 30–45 km/h; 200–400 vehicles/hour; 15–30 C/m; low maintenance; 8–15 years.
+
+Appearance: Compact grey, cream or reddish gravel with small stones, shallow drainage ditches and slightly raised shoulders.
+
+Variants: Fine gravel, coarse gravel, pale countryside gravel, red laterite gravel, mountain gravel and reinforced construction gravel.
+
+Gameplay: More reliable than dirt, but still noisy and dusty. Heavy rain can temporarily reduce its speed and condition.
+
+3. Basic asphalt road
+
+Purpose: Ordinary residential and commercial streets.
+
+Specifications: 7–12 m; 2 lanes; 30–50 km/h; 600–1,200 vehicles/hour; 40–80 C/m; medium maintenance; 15–25 years.
+
+Appearance: Dark charcoal asphalt with thin painted centre lines, simple concrete kerbs, basic sidewalks and occasional storm drains.
+
+Variants: Standard blacktop, light-grey asphalt, older cracked road, newly resurfaced road, brick-edged road, tropical road and European-style residential street.
+
+Gameplay: Standard reliable road for ordinary development.
+
+4. Two-lane collector road
+
+Purpose: Connect small residential streets to larger roads.
+
+Specifications: 12–20 m; 2–4 lanes; 40–60 km/h; 1,200–2,500 vehicles/hour; 80–150 C/m; medium maintenance; 20–30 years.
+
+Appearance: Broad asphalt carriageway, visible lane markings, continuous sidewalks, junction arrows, street lamps and occasional bus bays.
+
+Variants: Residential collector, commercial collector, tree-lined collector, neighbourhood avenue, traditional urban collector and modern concrete collector.
+
+Gameplay: Carries traffic between local streets and arterial roads. Too many direct building entrances can reduce flow.
+
+5. Four-lane arterial road
+
+Purpose: Main city roads that handle heavy traffic.
+
+Specifications: 20–30 m; 4 lanes; 50–70 km/h; 2,500–4,000 vehicles/hour; 150–250 C/m; medium-high maintenance; 25–35 years.
+
+Appearance: Wide asphalt with four clearly separated lanes, turning markings, larger intersections, signal poles, substantial sidewalks and stronger street lighting.
+
+Variants: Standard arterial, tree-lined boulevard, commercial avenue, industrial arterial, divided median road and modern urban arterial.
+
+6. Six-lane boulevard
+
+Purpose: Major urban corridors, commercial centres and high-density districts.
+
+Specifications: 30–42 m; 6 lanes; 50–70 km/h; 4,000–6,000 vehicles/hour; 250–450 C/m; high maintenance; 25–40 years.
+
+Appearance: Wide divided road, landscaped central median, decorative lamps, larger traffic signals, pedestrian crossings, turning lanes and optional cycle tracks.
+
+Variants: Palm boulevard, luxury city boulevard, European boulevard, tropical boulevard, modern glass-district boulevard, heritage avenue and illuminated night boulevard.
+
+Upgrades: Smart lights, underground utility ducts, dedicated bus lanes, protected cycle tracks, automated traffic monitoring and decorative lighting.
+
+7. Eight-lane metropolitan road
+
+Purpose: Connect major city districts and high-density business centres.
+
+Specifications: 38–50 m; 8 lanes; 60–80 km/h; 6,000–8,000 vehicles/hour; 400–650 C/m; high maintenance; 25–35 years.
+
+Appearance: Four lanes in each direction, central barrier or landscaped divider, large overhead signs, high-mast lighting and multiple turning lanes.
+
+Variants: Concrete metropolitan highway, commercial skyline avenue, landscaped urban express boulevard and industrial metropolitan road.
+
+8. Ten- or twelve-lane mega boulevard
+
+Purpose: Extremely large metropolitan corridors and major inter-district connections.
+
+Specifications: 50–70 m; 10–12 lanes; 60–90 km/h; 8,000–12,000 vehicles/hour; 650–1,000 C/m; very high maintenance; 25–40 years.
+
+Appearance: Extremely wide paved corridor with several lane groups, central transit reservation, massive junctions, tall overhead signs and long-distance street lighting.
+
+Variants: Mega commercial avenue, futuristic smart boulevard, national capital boulevard and monumental civic avenue.
+
+Trade-off: Very high capacity but consumes large amounts of urban land and can create difficult pedestrian crossings.
+
+9. One-way street
+
+Purpose: Manage traffic direction in dense districts.
+
+Specifications: 6–18 m; 1–3 lanes; 30–60 km/h; 500–3,000 vehicles/hour; 60–220 C/m.
+
+Appearance: Directional arrows, one-way signs, narrower carriageways, parking bays and compact intersections.
+
+Variants: Historic one-way street, modern one-way commercial lane, narrow residential one-way and downtown one-way system.
+
+10. Pedestrian-only street
+
+Purpose: Shopping streets, historic centres, pedestrian districts and tourist areas.
+
+Specifications: 4–12 m; no normal vehicle lanes; 5–10 km/h pedestrian design speed; 3,000–10,000 pedestrians/hour; 50–150 C/m.
+
+Appearance: Decorative paving stones, brick patterns, benches, trees, bollards, cafés, small signs and warm pedestrian lighting.
+
+Variants: European shopping street, traditional market street, tropical pedestrian street, luxury retail promenade, heritage stone lane and futuristic pedestrian corridor.
+
+Gameplay: Increases pedestrian activity and land value while restricting ordinary car access.
+
+11. Shared-space street
+
+Purpose: Low-speed neighbourhood streets shared by pedestrians, cyclists and vehicles.
+
+Specifications: 8–16 m; low-speed mixed traffic; 10–25 km/h; 200–800 vehicles/hour; 80–180 C/m.
+
+Appearance: Continuous paving without strong kerb separation, decorative planters, short lamp posts, trees and raised pedestrian areas.
+
+Gameplay: Attractive and walkable, but unsuitable for high-speed traffic.
+
+12. Residential cul-de-sac
+
+Purpose: Quiet residential streets ending in a turning area.
+
+Specifications: 6–12 m; 1–2 lanes; 15–30 km/h; 100–300 vehicles/hour; 50–120 C/m.
+
+Appearance: Curved dead-end roadway, central turning circle, small green island, driveway entrances and residential lighting.
+
+Gameplay: Low through-traffic, high residential comfort, but poor network connectivity.
+
+13. Service road
+
+Purpose: Access rear entrances, warehouses, shops, loading areas and maintenance facilities.
+
+Specifications: 5–10 m; 1–2 lanes; 15–35 km/h; 200–700 vehicles/hour; 35–100 C/m.
+
+Appearance: Narrow asphalt, loading markings, service gates, utility covers and functional lighting.
+
+14. Industrial freight road
+
+Purpose: Connect factories, freight terminals, warehouses, mines and ports.
+
+Specifications: 10–24 m; 2–4 lanes; 40–60 km/h; 1,000–3,000 vehicles/hour; 100–250 C/m.
+
+Appearance: Reinforced dark pavement, heavy-duty markings, wide turning radii, drainage channels, loading signs and occasional security gates.
+
+Gameplay: Supports heavier vehicles and industrial traffic. Nearby residential buildings receive more noise and pollution.
+
+15. Bus-only road
+
+Purpose: Give public buses a dedicated route.
+
+Specifications: 7–12 m; 1–2 bus lanes; 30–50 km/h; 60–120 buses/hour; 100–220 C/m.
+
+Appearance: Coloured bus-lane pavement, large BUS lettering, signal priority lights, dedicated stations and barriers.
+
+16. Bicycle street
+
+Purpose: Give cyclists priority on a low-speed mixed street.
+
+Specifications: 5–10 m; 1–2 mixed lanes; 10–30 km/h; 500–2,000 cyclists/hour; 45–120 C/m.
+
+Appearance: Green or red bicycle markings, bicycle symbols, traffic-calming platforms and low street lamps.
+
+17. Protected cycle track
+
+Purpose: Safe cycling separate from motor vehicles.
+
+Specifications: 2–4 m per direction; 15–30 km/h; 1,000–3,000 cyclists/hour; 30–100 C/m.
+
+Appearance: Coloured smooth pavement, protective kerbs, bollards, directional signs, cycle crossings and dedicated signals.
+
+18. Emergency vehicle corridor
+
+Purpose: Reserve clear passage for emergency vehicles.
+
+Specifications: 4–8 m; 1–2 lanes; 50–90 km/h; capacity depends on network design; 100–250 C/m.
+
+Appearance: Special road markings, access barriers, emergency signs and dedicated signal controls.
+
+Gameplay: Reduces emergency response times when connected to hospitals, fire stations and police stations.
+
+19. High-occupancy vehicle lane
+
+Purpose: Encourage carpooling and shared transport.
+
+Specifications: 3.5–4 m lane; 50–90 km/h; 1,000–2,000 vehicles/hour; 80–200 C/m.
+
+Appearance: Diamond road markings, overhead eligibility signs and separate entry points.
+
+20. Reversible traffic lane
+
+Purpose: Increase capacity during peak travel periods.
+
+Specifications: 3.5–4 m lane; 40–80 km/h; variable capacity; 120–250 C/m.
+
+Appearance: Overhead red X and green arrow signals, reversible lane markers and electronic signs.
+
+Gameplay: Adds complicated traffic-control requirements but can improve peak-hour flow.
+
+21. Expressway
+
+Purpose: Connect different parts of a metropolitan area without frequent intersections.
+
+Specifications: 25–40 m; 4–6 lanes; 80–110 km/h; 6,000–9,000 vehicles/hour; 300–700 C/m.
+
+Appearance: Divided pavement, crash barriers, controlled entry ramps, large direction signs and sparse roadside lighting.
+
+22. Urban freeway
+
+Purpose: High-capacity controlled-access transport through a large city.
+
+Specifications: 35–55 m; 6–8 lanes; 80–110 km/h; 8,000–12,000 vehicles/hour; 450–850 C/m.
+
+Appearance: Multiple lanes, reinforced barriers, flyover approaches, large directional signs, noise walls and controlled-access ramps.
+
+23. Elevated highway
+
+Purpose: Carry major traffic above existing streets, railways or built-up land.
+
+Specifications: 20–45 m; 4–8 lanes; 60–100 km/h; 5,000–11,000 vehicles/hour; 700–1,400 C/m.
+
+Appearance: Concrete columns, elevated deck, protective sides, expansion joints, underpass lighting and massive support pillars.
+
+Variants: Concrete elevated expressway, steel viaduct, landscaped elevated road and futuristic elevated highway.
+
+24. Underground road
+
+Purpose: Move traffic below dense urban districts.
+
+Specifications: 8–25 m; 2–6 lanes; 40–90 km/h; 2,000–8,000 vehicles/hour; 900–1,800 C/m.
+
+Appearance: Ventilation buildings, tunnel portals, tiled interiors, emergency alcoves, lane lights and illuminated exit signs.
+
+Gameplay: Saves surface land but requires ventilation, lighting, fire safety and expensive maintenance.
+
+25. Ring road
+
+Purpose: Carry traffic around the main urban centre.
+
+Specifications: 25–50 m; 4–8 lanes; 60–100 km/h; 5,000–10,000 vehicles/hour; 350–850 C/m.
+
+Appearance: Long sweeping curves, large junctions, directional signs, landscaped edges and regular interchanges.
+
+26. Bypass road
+
+Purpose: Divert through-traffic away from busy city districts.
+
+Specifications: 15–35 m; 2–6 lanes; 60–100 km/h; 2,000–8,000 vehicles/hour; 200–650 C/m.
+
+Appearance: Wide peripheral roadway, rural or semi-urban shoulders, highway signs and limited access points.
+
+27. Highway interchange
+
+Purpose: Allow traffic to move between highways and major roads.
+
+Types: Diamond, cloverleaf, trumpet, directional stack, turbine, partial cloverleaf and compact urban interchange.
+
+Specifications: 4–20 ramp segments; 1–3 lanes per ramp; 40–80 km/h; 2,000–10,000 vehicles/hour depending on design.
+
+Appearance: Layered ramps, bridges, retaining walls, painted arrows, large signs and landscaped central spaces.
+
+28. Roundabout
+
+Purpose: Control traffic at intersecting roads without ordinary signal cycles.
+
+Types: Mini, single-lane, two-lane, turbo, landscaped, multi-arm and highway roundabout.
+
+Appearance: Central island with grass, trees, stone monuments, flowerbeds, sculptures or lighting.
+
+29. Traffic-light intersection
+
+Purpose: Organise vehicle and pedestrian movements.
+
+Types: Basic four-way, multi-lane, pedestrian-priority, smart intersection, dedicated turning lanes and transit-priority junction.
+
+Appearance: Signal poles, pedestrian crossings, stop lines, lane arrows, signal cabinets and overhead signs.
+
+Gameplay: Improves safety but may cause queues when poorly timed.
+
+30. Grade-separated intersection
+
+Purpose: Allow roads to cross without conflicting surface traffic.
+
+Types: Road over road, road under road, partial flyover, full flyover and stacked interchange.
+
+Appearance: Elevated decks, support columns, ramps, sound barriers, bridge rails and lighting.
+
+Gameplay: High cost; substantial capacity improvement.
+
+2. ROAD FURNITURE AND STREET INFRASTRUCTURE
+
+These smaller assets make streets feel like actual functioning urban spaces.
+
+No.	Asset	Purpose and appearance
+31	Basic sidewalk	Concrete pedestrian path with kerbs and joints; 1.5–2.5 m wide.
+32	Wide commercial sidewalk	3–6 m paved walkway with shopfront access, trees and seating.
+33	Decorative pavement	Brick, stone, granite or patterned tile surfaces for premium districts.
+34	Pedestrian crossing	Painted zebra lines, tactile paving and crossing signals.
+35	Pedestrian bridge	Steel or concrete walkway above a road, with stairs, ramps and protective railings.
+36	Pedestrian underpass	Underground passage with tiled walls, lights, drains and accessibility ramps.
+37	Street lamps	Basic poles, decorative heritage lights, LED units and smart lighting.
+38	Traffic sign system	Speed signs, directional signs, lane signs, warning signs and digital boards.
+39	Road barriers	Concrete medians, steel barriers, bollards and removable security barriers.
+40	Noise barrier	Transparent, concrete or planted roadside walls that reduce nearby traffic noise.
+41	Bus shelter	Roof, seating, route map, timetable, lighting and optional live-arrival display.
+42	Street trees and planters	Trees, tree pits, raised planters and planted dividers that improve appearance and reduce heat.
+43	Parking bays	Roadside parking, angled parking, accessible bays and loading spaces.
+44	Street parking garage	Multi-storey or underground vehicle storage with ramps, gates and payment equipment.
+45	EV charging station	Charging pillars, cable arms, parking markings and electrical cabinets.
+46	Public toilets	Small modular, heritage or premium restroom facilities with water and sewage connections.
+47	Street benches	Metal, concrete, timber or smart benches with different styles.
+48	Public bins	General waste, recycling, compost and smart sensor bins.
+49	Street kiosks	Small news, food, ticket or information kiosks.
+50	Public telephone and Wi-Fi point	Compact communication pillar, hotspot equipment and information screen.
+51	Road maintenance depot	Stores repair equipment, vehicles, salt, signs and road materials.
+52	Road inspection centre	Monitors traffic conditions, road damage, cameras and maintenance needs.
+
+3. PUBLIC TRANSPORT AND PASSENGER INFRASTRUCTURE
+
+TheoTown’s bus, rail, route and airport systems are particularly useful inspiration for this category. Predy Games
+
+Bus network
+
+| No. | Asset | Proposed capacity / design | Appearance | |—:|—|—|—| | 53 | Basic bus stop | 300–600 passengers/hour; roadside pole, timetable and small shelter. | | 54 | Covered bus stop | 500–900 passengers/hour; glass shelter, seats, lighting and route display. | | 55 | Bus terminal | 2,000–6,000 passengers/hour; multiple bays, passenger hall and turnaround area. | | 56 | Intercity bus terminal | 1,000–4,000 passengers/hour; large departure boards, ticketing, waiting hall and coach bays. | | 57 | Bus depot | 30–100 buses; maintenance sheds, parking rows, fuel and charging infrastructure. | | 58 | Electric bus depot | 30–120 buses; charging gantries, power cabinets and maintenance equipment. | | 59 | Bus rapid transit station | 3,000–10,000 passengers/hour; enclosed platforms and dedicated bus corridors. | | 60 | BRT interchange | 5,000–15,000 passengers/hour; multiple platforms, pedestrian bridges and route connections. |
+
+Bus vehicle classes: Mini-bus, standard bus, articulated bus, double-decker bus, electric bus, hydrogen bus, airport coach and intercity coach.
+
+Tram and light rail
+
+| No. | Asset | Proposed capacity / design | Appearance | |—:|—|—|—| | 61 | Tram track | Two rails embedded in paving or placed in a dedicated corridor. | | 62 | Tram stop | 500–1,500 passengers/hour; narrow platform, shelter and route sign. | | 63 | Tram station | 1,500–4,000 passengers/hour; larger platform, ticket machines and passenger information. | | 64 | Tram depot | 20–80 tram vehicles; long sheds, track fans and repair pits. | | 65 | Street-running tram | Street-level rail with overhead wires, crossings and traffic priority. | | 66 | Reserved light-rail corridor | Separate tracks, stations, protective fencing and grade-separated crossings. |
+
+Visual skins: Vintage red tram, modern low-floor tram, silver metropolitan tram, colourful regional tram and futuristic articulated tram.
+
+Passenger rail
+
+| No. | Asset | Proposed capacity / design | Appearance | |—:|—|—|—| | 67 | Single railway track | One rail line with sleepers, ballast, signal posts and overhead wiring when electrified. | | 68 | Double railway track | Two tracks with crossings and signals for two-way operation. | | 69 | Local railway station | 2,000–8,000 passengers/hour; platforms, staircases, shelters and ticketing. | | 70 | Major railway station | 8,000–25,000 passengers/hour; multiple platforms, large roof, concourse and shops. | | 71 | Central railway terminal | 20,000–50,000 passengers/hour; monumental station hall, many platforms and interchange corridors. | | 72 | Rail yard | Multiple sidings, maintenance tracks, signals and storage space. | | 73 | Rail maintenance workshop | Covered repair sheds, inspection pits, cranes and spare-parts buildings. | | 74 | Railway signalling centre | Control room, antennas, communication equipment and signalling cabinets. | | 75 | Railway bridge | Steel truss, concrete girder or arch bridge supporting railway tracks. | | 76 | Railway tunnel | Underground or mountain railway with ventilation and emergency exits. |
+
+Metro and rapid transit
+
+| No. | Asset | Proposed capacity / design | Appearance | |—:|—|—|—| | 77 | Underground metro track | Twin tunnel system with electric rail, lights and ventilation. | | 78 | Small metro entrance | 1,000–3,000 passengers/hour; escalators, stairs and entrance canopy. | | 79 | Underground metro station | 5,000–15,000 passengers/hour; tiled platforms, signs, ticket gates and ventilation. | | 80 | Major metro interchange | 15,000–40,000 passengers/hour; multiple platforms, transfer tunnels and large concourses. | | 81 | Elevated metro station | Raised platform, structural columns, escalators and a covered passenger hall. | | 82 | Metro depot | Train storage, washing, repair sheds, switching tracks and electrical equipment. | | 83 | Metro control centre | Network screens, dispatch rooms, communications and backup power. |
+
+Special transit systems
+
+No.	Asset	Purpose and appearance
+84	Monorail track	Elevated single-beam concrete or steel guideway.
+85	Monorail station	Raised platform with enclosed passenger access.
+86	Maglev line	Futuristic guideway with streamlined vehicles and high-speed stations.
+87	Maglev terminal	Large modern station with glass, metal and distinctive aerodynamic architecture.
+88	Cable car station	Mountain or urban cable transport with towers, cables and enclosed gondolas.
+89	Funicular station	Sloped railway station with retaining walls and two-way cable vehicles.
+90	Ferry terminal	Waterfront passenger hall, docks, boarding ramps and ticketing.
+91	Water taxi dock	Small floating or fixed dock with waiting shelter.
+92	Transit interchange	Connects bus, train, metro, tram, taxi and pedestrian networks.
+93	Park-and-ride facility	Large parking building beside a public transport station.
+94	Bicycle-sharing station	Bicycle docks, payment terminal, shelter and digital information panel.
+
+4. AIRPORT AND AVIATION INFRASTRUCTURE
+
+| No. | Asset | Proposed design and capacity | Appearance | |—:|—|—|—| | 95 | Small airstrip | One short runway for light aircraft; simple grass or asphalt surface. | | 96 | Regional airport | 1 runway; 500–2,000 passengers/hour; compact terminal and apron. | | 97 | International airport | 2–4 runways; 5,000–20,000 passengers/hour; major terminal, hangars and control tower. | | 98 | Airport terminal extension | Adds gates, baggage systems, passenger halls and retail space. | | 99 | Airport runway | Markings, lights, safety zones, approach systems and pavement. | | 100 | Taxiway system | Links runways, terminals and hangars. | | 101 | Aircraft apron | Aircraft parking areas, service vehicles, boarding bridges and fuel points. | | 102 | Aircraft hangar | Large enclosed aircraft maintenance building with wide sliding doors. | | 103 | Airport control tower | Tall glass observation level, communications equipment and radar systems. | | 104 | Cargo airport terminal | Freight warehouses, cargo loading areas and secure handling facilities. | | 105 | Helicopter landing pad | Rooftop or ground-level pad with safety markings, lighting and access. | | 106 | Helicopter emergency base | Rescue helicopters, helipads, maintenance building and emergency dispatch. | | 107 | Airport parking structure | Multi-storey parking beside the passenger terminal. | | 108 | Airport rail station | Connects airport terminals to the city railway or metro. | | 109 | Airport cargo access road | Dedicated freight connection between cargo facilities and highways. |
+
+Appearance themes: Small countryside airport, tropical coastal airport, international glass terminal, regional stone-and-steel terminal, modern megacity airport and futuristic automated airport.
+
+5. ELECTRICITY AND ENERGY INFRASTRUCTURE
+
+Electricity should work as a connected production, transmission, distribution and demand system.
+
+Power generation
+
+No.	Asset	Proposed output	Visual design
+110	Small diesel generator	2–10 MW	Compact industrial building, exhaust pipes, fuel tanks and transformers.
+111	Oil power station	50–200 MW	Industrial chimneys, large storage tanks and heavy machinery.
+112	Coal power plant	100–500 MW	Large boilers, cooling equipment, coal storage and tall chimneys.
+113	Gas power plant	100–600 MW	Modern industrial halls, gas pipes, turbine structures and cooling systems.
+114	Nuclear power station	500–2,000 MW	Massive turbine buildings, containment structures and cooling towers.
+115	Hydroelectric dam	50–1,500 MW	Concrete dam, reservoir, spillway and turbine hall.
+116	Small hydro plant	1–100 MW	Compact river intake, turbine house and water channel.
+117	Wind farm	2–6 MW per turbine	Tall towers, three-blade rotors, access roads and transformer stations.
+118	Offshore wind farm	5–15 MW per turbine	Large offshore turbines, sea foundations and underwater cables.
+119	Solar farm	20–300 MW	Rows of dark-blue solar panels, inverters and control buildings.
+120	Rooftop solar system	5–500 kW per building	Roof-mounted panels, wiring and compact inverter equipment.
+121	Geothermal plant	10–150 MW	Steam pipes, drilling towers and low-profile industrial equipment.
+122	Biomass power station	10–150 MW	Fuel storage, processing building, boiler house and exhaust equipment.
+123	Waste-to-energy plant	20–200 MW	Industrial waste-processing hall, tall chimney and enclosed delivery area.
+124	Tidal power plant	5–300 MW	Coastal turbines or underwater energy structures.
+
+Electricity distribution
+
+| No. | Asset | Purpose and proposed values | Appearance | |—:|—|—|—| | 125 | Small transformer | Steps voltage down for local use; compact fenced electrical box. | | 126 | Local substation | 10–100 MW; transformers, steel frames, insulators and control cabinets. | | 127 | Major substation | 100–500 MW; large outdoor electrical yard and switching structures. | | 128 | High-voltage power line | Carries electricity across long distances; tall steel lattice towers. | | 129 | Medium-voltage lines | Connect substations and districts; smaller pylons or poles. | | 130 | Underground power cable | Hidden distribution network; visible access cabinets and marked utility covers. | | 131 | Smart-grid control centre | Monitors electricity production, demand, outages and grid stability. | | 132 | Battery storage station | 10–500 MWh; modular battery containers and fire-safety structures. | | 133 | Pumped-storage energy reservoir | Stores energy by pumping water uphill; upper and lower reservoirs. | | 134 | Microgrid controller | Coordinates local generation, storage and neighbourhood demand. |
+
+Power mechanics to implement:
+
+* Buildings consume electricity according to their type, size and activity.
+* Power lines must physically connect the network.
+* Substations have finite throughput.
+* Generation shortages cause outages.
+* Batteries can reduce peak demand.
+* Different plants have different emissions, costs, reliability and terrain requirements.
+* Solar and wind output changes with weather and time.
+* Advanced power networks can automatically redistribute electricity after a failure.
+
+6. WATER SUPPLY INFRASTRUCTURE
+
+Water should be a complete network, from the natural source to the building and back through wastewater treatment.
+
+No.	Asset	Proposed capacity	Appearance
+135	Groundwater well	500–5,000 m³/day	Small concrete well structure, pump equipment and access path.
+136	River water intake	5,000–100,000 m³/day	Intake tower, screens, pipes and protected river edge.
+137	Lake intake	5,000–100,000 m³/day	Floating or fixed intake structure with pipelines.
+138	Reservoir	100,000–10 million m³ storage	Large water body, embankments, access roads and spillways.
+139	Dam water reservoir	1–100 million m³ storage	Massive retaining wall, water gates and monitoring equipment.
+140	Water treatment plant	5,000–200,000 m³/day	Filter buildings, sediment tanks, chemical storage and control rooms.
+141	Desalination plant	5,000–200,000 m³/day	Coastal industrial facility, intake pipes and membrane-processing halls.
+142	Water pumping station	5,000–100,000 m³/day	Pump building, large pipes and electrical equipment.
+143	Water tower	500–10,000 m³ storage	Elevated cylindrical tank or architectural tower.
+144	Ground-level storage tank	1,000–50,000 m³	Large steel or concrete circular tanks.
+145	Main water pipeline	0.1–5 million litres/hour	Underground pipe network with access covers and pumping connections.
+146	Local water pipe	Smaller neighbourhood distribution	Narrow underground pipe with valve boxes.
+147	Water pressure regulator	Maintains zone pressure	Compact valve chamber and pressure sensors.
+148	Smart water monitoring station	Measures flow and leakage	Small control cabinet with communication antenna.
+149	Public water fountain	Local public access	Stone, metal or decorative fountain with water animation.
+150	Fire hydrant	Emergency water access	Brightly coloured street-level hydrant.
+
+Gameplay: The water network should track supply, treatment, storage, pressure, distribution, demand, leakage and contamination. An area with no water connection should not develop normally.
+
+7. SEWAGE, DRAINAGE AND STORMWATER INFRASTRUCTURE
+
+Wastewater
+
+No.	Asset	Proposed capacity	Appearance
+151	Local sewer pipe	Neighbourhood wastewater collection	Underground pipe with manholes and inspection chambers.
+152	Main sewage collector	Large district wastewater flow	Large buried pipe with deep access chambers.
+153	Sewage pumping station	1,000–100,000 m³/day	Pump building, wet well, pipework and ventilation.
+154	Primary wastewater treatment plant	5,000–100,000 m³/day	Settling tanks, treatment basins and sludge equipment.
+155	Advanced wastewater treatment plant	10,000–500,000 m³/day	Multiple circular tanks, filtration halls and control buildings.
+156	Sludge treatment facility	100–10,000 tonnes/day	Digestion tanks, drying structures and enclosed processing buildings.
+157	Water reclamation plant	5,000–200,000 m³/day	Advanced filters, membrane buildings and reuse reservoirs.
+158	Industrial wastewater plant	Depends on industry	Heavy-duty treatment tanks, chemical handling and monitoring systems.
+159	Wastewater discharge outlet	Depends on treatment plant	Controlled outfall, inspection structure and discharge monitoring.
+
+Stormwater and flood drainage
+
+No.	Asset	Purpose and appearance
+160	Street storm drain	Kerb-level grated inlet for rainwater.
+161	Stormwater pipe	Underground drainage network with inspection chambers.
+162	Stormwater pumping station	Pumps water out of low-lying areas; industrial pump building.
+163	Retention pond	Stores rainwater temporarily; landscaped pond with control gates.
+164	Detention basin	Dry basin that fills during heavy rain; grass slopes and outlet structure.
+165	Urban rain garden	Planted depression that absorbs runoff.
+166	Bioswale	Long planted drainage channel along streets and parking spaces.
+167	Permeable pavement	Special porous surface that lets water enter the ground.
+168	Floodwater canal	Open concrete or natural channel carrying excess water.
+169	Floodgate	Movable barrier that controls water flow.
+170	River embankment	Reinforced riverbank with stone, concrete or green slopes.
+
+Gameplay: Rainfall, paved surface coverage, drainage capacity, terrain height, river levels and maintenance should determine flood risk.
+
+8. WASTE COLLECTION AND RECYCLING
+
+No.	Asset	Proposed capacity	Appearance
+171	Street waste bin	Small neighbourhood waste collection	Metal or plastic bins with lids and collection markings.
+172	Recycling point	100–500 tonnes/month	Multi-coloured collection containers and signage.
+173	Waste collection depot	20–100 vehicles	Truck parking, garages, washing area and dispatch building.
+174	Waste transfer station	100–1,000 tonnes/day	Large loading hall, vehicle ramps and compactors.
+175	Landfill	100–2,000 tonnes/day	Earth-covered waste mounds, service roads and gas collection pipes.
+176	Materials recovery facility	100–2,000 tonnes/day	Industrial sorting halls, conveyors and sorting machinery.
+177	Paper recycling plant	50–1,000 tonnes/day	Industrial processing building, pulp tanks and storage areas.
+178	Plastic recycling plant	20–500 tonnes/day	Sorting conveyors, shredding machines and processing halls.
+179	Metal recycling yard	50–1,000 tonnes/day	Large outdoor storage, cranes and industrial sheds.
+180	Glass recycling plant	20–500 tonnes/day	Enclosed furnace building, crushing and sorting sections.
+181	Organic compost facility	20–500 tonnes/day	Covered composting rows, ventilation structures and green waste storage.
+182	Biogas plant	1–50 MW energy equivalent	Anaerobic digestion tanks, gas holders and processing building.
+183	Incineration plant	100–1,500 tonnes/day	Large industrial building, furnace hall and emission-control equipment.
+184	Hazardous-waste centre	10–200 tonnes/day	Secure enclosed buildings, isolation areas and specialist transport access.
+185	Electronic-waste recycling centre	10–200 tonnes/day	Modern industrial hall, sorting benches and secure storage.
+
+Gameplay: Waste collection should depend on trucks, road connectivity, facility capacity, district demand and recycling behaviour. Overflow causes litter, pollution, disease risk and land-value loss.
+
+9. DIGITAL AND COMMUNICATION INFRASTRUCTURE
+
+No.	Asset	Purpose and appearance
+186	Telephone exchange	Connects fixed communication services; low industrial building with cable entry points.
+187	Fibre-optic cabinet	Local broadband distribution; small street-side technical cabinet.
+188	Fibre backbone station	Connects districts and major data routes; secure building with cable ducts.
+189	Mobile phone tower	Cellular coverage; lattice or monopole structure with antennas.
+190	Rooftop mobile antenna	Adds coverage in dense city districts; compact antenna panels on buildings.
+191	5G small-cell unit	Street-level communication node; small pole-mounted equipment.
+192	Data centre	Large server building with cooling equipment, backup generators and security perimeter.
+193	Internet exchange facility	Routes network traffic between providers; secure technical building.
+194	Satellite communication station	Large dish antennas, control cabins and protected grounds.
+195	Emergency communications centre	Coordinates city-wide warnings and emergency information systems.
+196	Smart-city control centre	Monitors road traffic, power, water, public safety and environmental sensors.
+197	Public Wi-Fi hotspot	Street furniture with access point and small information display.
+198	Weather monitoring station	Sensors, rain gauges, wind instruments and small radar equipment.
+199	Air-quality monitoring station	Small scientific installation with measuring equipment and data antenna.
+200	Flood-monitoring station	River-height sensors, cameras and water-level equipment.
+
+Gameplay: Digital infrastructure increases service efficiency, improves traffic signals and emergency coordination, and unlocks advanced automation. Data centres consume significant electricity and cooling water.
+
+10. FIRE, POLICE AND EMERGENCY SERVICES
+
+BuildCity explicitly links service coverage with safety and events such as fire and crime, which makes this an important system to implement. Free 3D Browser City Builder Game
+
+Fire and rescue
+
+No.	Asset	Proposed capacity / coverage	Appearance
+201	Small fire station	1–3 fire vehicles; 1–2 km response radius	Compact red-brick or modern concrete building with garage doors.
+202	Large fire station	4–10 vehicles; 2–4 km	Multiple garages, training tower and operations building.
+203	Metropolitan fire headquarters	10–30 vehicles; 4–8 km	Large command centre, dispatch building and several vehicle bays.
+204	Industrial fire station	Specialised industrial response	Heavy-duty building, chemical response equipment and larger vehicle access.
+205	Airport fire station	Airport-specific emergency response	Long vehicle bays, direct runway access and specialist equipment.
+206	Fire training centre	Training capacity varies	Practice towers, training yards and controlled training structures.
+207	Wildfire response base	Forest and rural fire coverage	Vehicle sheds, water storage, lookout structures and helicopter landing area.
+208	Rescue helicopter base	Aerial rescue coverage	Hangar, helipad, dispatch and maintenance area.
+209	Emergency command centre	Coordinates major emergency events	Large operations building with communication equipment.
+
+Police and security
+
+No.	Asset	Proposed capacity / coverage	Appearance
+210	Police kiosk	Small neighbourhood coverage	Small public-facing booth with signage and patrol parking.
+211	Local police station	1–3 patrol units; 1–2 km	Compact office, parking spaces and secure entrance.
+212	District police station	4–10 patrol units; 2–4 km	Larger station, vehicle garage and administrative wing.
+213	Police headquarters	City-wide coordination	Large civic building with command rooms and parking.
+214	Traffic police centre	Controls major road networks	Operations centre, patrol bays and traffic-monitoring screens.
+215	Emergency call centre	Call-handling capacity based on population	Dispatch building with communication equipment.
+216	Police helicopter base	Aerial patrol and rescue support	Hangar, helipad, operations room and fuel storage.
+217	Forensic laboratory	Investigation support	Secure modern building with laboratories and controlled entrances.
+218	Disaster coordination centre	Coordinates large-scale events	Reinforced operations building with backup generators and communications.
+
+Possible events: Building fires, industrial fires, traffic collisions, public disorder, storm damage, crime, infrastructure failures and emergency evacuations.
+
+11. HEALTHCARE AND MEDICAL INFRASTRUCTURE
+
+No.	Asset	Proposed capacity	Appearance
+219	First-aid point	Small local population coverage	Compact public health kiosk with clear medical signage.
+220	Medical clinic	500–3,000 patients/day	Small modern building with waiting area and examination rooms.
+221	Primary healthcare centre	1,000–5,000 patients/day	Mid-sized building with treatment rooms and ambulance access.
+222	General hospital	5,000–20,000 patients/day	Multi-storey medical complex, emergency entrance and ambulance bays.
+223	Large metropolitan hospital	20,000–50,000 patients/day	Large multi-wing hospital with helipad, parking and major emergency department.
+224	Specialist hospital	Depends on speciality	Distinctive specialist building for heart, cancer, children’s or other healthcare.
+225	Trauma centre	Large emergency capacity	Strong emergency access, ambulance bays and specialist treatment facilities.
+226	Medical research centre	Research and laboratory capacity	Modern scientific campus with clean architecture.
+227	Blood bank	Storage and distribution capacity	Compact medical building with temperature-controlled storage.
+228	Diagnostic laboratory	Testing capacity	Clinical laboratory building with clean technical appearance.
+229	Rehabilitation centre	200–2,000 patients/day	Quiet landscaped healthcare facility.
+230	Public health administration centre	District-wide public health coordination	Administrative building and medical logistics area.
+231	Ambulance station	2–20 ambulances	Garage, dispatch building and emergency access road.
+232	Hospital helipad	Emergency aircraft access	Rooftop or ground-level pad with clear markings and lighting.
+
+Gameplay connections: Healthcare improves health, reduces disease impact and supports population growth. Coverage, staffing, capacity and road access all matter.
+
+12. EDUCATION, RESEARCH AND KNOWLEDGE INFRASTRUCTURE
+
+No.	Asset	Proposed capacity	Appearance
+233	Small daycare	50–150 children	Small colourful building, playground and secure entrance.
+234	Kindergarten	100–300 children	Low-rise colourful building with gardens and play areas.
+235	Primary school	300–1,000 students	School building, sports yard, assembly space and playground.
+236	Secondary school	500–2,000 students	Larger campus, classrooms, laboratory block and sports facilities.
+237	High school	1,000–3,000 students	Multiple classroom wings, library, laboratory and sports grounds.
+238	Technical institute	500–3,000 students	Workshop buildings, machine labs and training halls.
+239	Vocational college	500–2,000 students	Practical classrooms, training equipment and workshop yards.
+240	University	5,000–30,000 students	Multi-building campus with lecture halls, libraries, gardens and student facilities.
+241	Research university	2,000–15,000 researchers and students	Modern laboratories, research blocks and specialised buildings.
+242	Public library	500–5,000 visitors/day	Large reading hall, bookshelves, public study rooms and quiet outdoor space.
+243	Central library	5,000–20,000 visitors/day	Monumental civic library, grand interior and multiple floors.
+244	Science museum	1,000–10,000 visitors/day	Exhibition hall, interactive displays and large public entrance.
+245	Innovation centre	Research and startup support	Modern glass building with meeting spaces and laboratories.
+246	Technology park	Multiple companies and laboratories	Campus-style office and research district.
+247	Observatory	Research and tourism	Dome-shaped building, telescope equipment and viewing deck.
+248	Planetarium	500–3,000 visitors/day	Circular building with large dome and star-themed entrance.
+
+Gameplay: Education can improve employment, productivity, research capacity, wages, innovation and the maximum density of certain districts.
+
+13. GOVERNMENT AND MUNICIPAL ADMINISTRATION
+
+No.	Asset	Purpose and appearance
+249	Local municipal office	Small council office with public service entrance.
+250	District administration building	Larger government office with meeting halls and parking.
+251	City hall	Landmark government building with civic plaza, flags and clock tower.
+252	Regional government complex	Multiple administrative buildings with formal landscaping.
+253	Tax administration centre	Revenue and municipal finance operations.
+254	Planning and development office	Coordinates city zoning, construction and infrastructure planning.
+255	Public works department	Manages roads, water, waste and city maintenance.
+256	City archives	Stores planning maps, records and municipal documents.
+257	Civil registration centre	Public service building for city administration.
+258	Election and civic centre	Public assembly and administrative facilities.
+
+14. INDUSTRY, MANUFACTURING AND LOGISTICS
+
+These assets should form a connected production chain, rather than acting only as decorative factories.
+
+Resource extraction
+
+No.	Asset	Capacity / role	Appearance
+259	Stone quarry	Extracts construction stone	Open excavation, terraced rock faces, crushers and haul roads.
+260	Sand extraction site	Produces sand	Pale excavation areas, conveyors and loading equipment.
+261	Gravel pit	Produces gravel	Large open pit, sorting equipment and heavy vehicle access.
+262	Iron ore mine	Extracts metal ore	Industrial excavation, mining structures and ore transport.
+263	Coal mine	Extracts coal	Mine entrance, conveyors, storage heaps and processing buildings.
+264	Copper mine	Extracts copper ore	Large excavation and ore-processing equipment.
+265	Oil field	Produces petroleum	Pumping installations, storage tanks and access roads.
+266	Natural gas field	Extracts natural gas	Well structures, pipes and gas-processing equipment.
+267	Forestry operation	Produces timber	Forest access roads, timber yards and processing sheds.
+268	Mineral processing facility	Refines raw minerals	Industrial conveyors, storage silos and processing halls.
+
+Manufacturing
+
+No.	Asset	Role and visual design
+269	Sawmill	Converts logs into timber; long industrial building with log yard.
+270	Brick factory	Makes construction bricks; kilns, storage yards and chimneys.
+271	Cement plant	Produces cement; massive silos, rotary kilns and conveyors.
+272	Steel mill	Produces steel; giant production halls, furnaces and cooling structures.
+273	Glass factory	Manufactures glass; enclosed high-temperature production halls.
+274	Textile factory	Makes fabric; long low-rise industrial buildings and storage.
+275	Food processing plant	Processes agricultural products; clean industrial halls and loading bays.
+276	Electronics factory	Manufactures electronic products; modern clean industrial architecture.
+277	Vehicle assembly plant	Assembles vehicles; extensive factory floor and test track.
+278	Machinery factory	Manufactures industrial equipment; large workshop halls and cranes.
+279	Pharmaceutical factory	Produces medical products; clean white building with controlled access.
+280	Chemical plant	Industrial chemical production; tanks, pipes and specialist safety areas.
+281	Semiconductor fabrication plant	Advanced electronics production; highly controlled cleanroom facility.
+282	Battery factory	Produces battery systems; large technical halls and storage areas.
+283	Robotics factory	Automated manufacturing; modern industrial building with robotic assembly lines.
+
+Warehousing and freight
+
+No.	Asset	Role and appearance
+284	Small warehouse	Local storage; simple rectangular building with loading door.
+285	Large distribution centre	Regional logistics; enormous building, trailer yards and loading docks.
+286	Cold storage warehouse	Refrigerated storage; insulated halls and cooling equipment.
+287	Container depot	Container storage; cranes, stacked containers and security gates.
+288	Freight terminal	Rail and road freight transfer; platforms, cargo halls and loading equipment.
+289	Inland container depot	Dry-port logistics; container stacks, customs building and rail access.
+290	Parcel sorting centre	Packages and deliveries; automated conveyor halls and delivery vehicle parking.
+291	Wholesale market	Bulk distribution; market halls, loading yards and service roads.
+292	Industrial logistics park	Collection of warehouses and transport facilities.
+293	Fuel distribution terminal	Fuel storage and transfer; tanks, pipes and industrial safety perimeter.
+
+Ports and maritime freight
+
+No.	Asset	Proposed role	Appearance
+294	Small fishing harbour	Local fishing and boat access	Small piers, fishing sheds and boats.
+295	Commercial port	Regional freight transfer	Warehouses, cranes, docks and access roads.
+296	Container port	Large-scale container trade	Huge cranes, container stacks, ship berths and control towers.
+297	Oil terminal	Bulk fuel transport	Tank farms, long pipelines, loading arms and protected berths.
+298	Passenger cruise terminal	Tourism and passenger shipping	Large waterfront terminal, promenades and boarding areas.
+299	Shipyard	Ship construction and repairs	Dry docks, cranes, fabrication halls and large vessels.
+300	Naval or coast guard harbour	Maritime safety and patrol services	Controlled dockyard, service sheds and patrol-boat berths.
+
+15. AGRICULTURE AND FOOD INFRASTRUCTURE
+
+No.	Asset	Purpose and appearance
+301	Small crop farm	Fields, irrigation ditches, farmhouse and equipment shed.
+302	Large mechanised farm	Large crop plots, tractor sheds and storage silos.
+303	Greenhouse complex	Glass structures, climate-control equipment and vegetable plots.
+304	Fruit orchard	Rows of fruit trees, irrigation and storage building.
+305	Livestock farm	Barns, fenced pastures and feed storage.
+306	Dairy farm	Cattle barns, milk-processing equipment and cooling tanks.
+307	Poultry farm	Large ventilated buildings and feed-storage structures.
+308	Fish farm	Ponds or floating cages, feed structures and water monitoring.
+309	Aquaculture centre	Specialised marine or freshwater farming facilities.
+310	Grain silo complex	Tall cylindrical storage silos with conveyors.
+311	Agricultural processing centre	Processing halls, storage buildings and truck access.
+312	Food distribution market	Large covered wholesale market with loading docks.
+313	Irrigation pumping station	Water pumps, channels and control structures.
+314	Agricultural research station	Greenhouses, laboratories and demonstration fields.
+
+Gameplay: Farms require suitable land, water, labour, storage and transport access. They generate food inputs for processing and trading systems.
+
+16. PARKS, GREEN SPACES AND ENVIRONMENTAL INFRASTRUCTURE
+
+Parks and public greenery
+
+No.	Asset	Appearance and gameplay
+315	Small neighbourhood park	Grass, trees, footpaths and benches; improves local happiness.
+316	Pocket park	Tiny green square between buildings; flowers, benches and paving.
+317	Urban garden	Planted community area, small greenhouse and raised garden beds.
+318	Large city park	Broad green space, lakes, walking paths and playgrounds.
+319	Botanical garden	Carefully arranged themed gardens, glasshouses and decorative ponds.
+320	Japanese-style garden	Stone lanterns, water features, curved bridges, plants and carefully shaped trees.
+321	Formal European garden	Symmetrical flowerbeds, fountains, hedges and sculpture.
+322	Tropical park	Palm trees, colourful flowers, shaded paths and water features.
+323	Forest park	Dense trees, trails, viewing platforms and woodland clearings.
+324	Riverside park	Walking and cycling paths, riverfront lawns and seating.
+325	Waterfront promenade	Broad paved walkway with lamps, benches and decorative railings.
+326	Green corridor	Continuous planted route connecting separate parks and districts.
+327	Urban forest	Large planted area with dense tree canopy and trails.
+328	City arboretum	Collection of different trees, educational signs and botanical paths.
+329	Community garden	Small shared planting area with sheds and greenhouses.
+
+Environmental protection
+
+No.	Asset	Purpose and appearance
+330	Air pollution filter facility	Reduces industrial air pollution; large filter towers and enclosed processing halls.
+331	Industrial emission monitoring centre	Measures factory emissions; sensors, small office and monitoring mast.
+332	Noise monitoring station	Tracks environmental noise; small instrument poles and control cabinet.
+333	River cleanup facility	Collects floating waste and supports water restoration.
+334	River restoration works	Naturalised banks, planted edges, flood-friendly landscaping and habitat areas.
+335	Wetland reserve	Shallow water, reeds, wildlife habitats and observation platforms.
+336	Protected forest reserve	Preserves woodland, restricts development and supports biodiversity.
+337	Wildlife rehabilitation centre	Veterinary buildings, animal enclosures and protected green surroundings.
+338	Coastal restoration project	Replants mangroves or restores coastal habitats.
+339	Environmental research centre	Laboratories and field-monitoring equipment.
+340	Land reclamation project	Carefully engineered new land with seawalls, drainage and staged construction.
+
+Gameplay: Green infrastructure should influence land value, heat, happiness, air quality, biodiversity, flood resistance and tourism.
+
+17. SPORTS, RECREATION AND CULTURAL INFRASTRUCTURE
+
+No.	Asset	Appearance and role
+341	Children’s playground	Colourful play equipment, safety flooring and small seating area.
+342	Outdoor fitness area	Exercise bars, equipment stations and rubber flooring.
+343	Community sports court	Multi-purpose painted court with fencing and lighting.
+344	Basketball court	Hard court, hoops, markings and spectator space.
+345	Tennis courts	Multiple courts, nets, perimeter fencing and spectator seating.
+346	Football field	Grass or artificial turf field, goals and small stands.
+347	Cricket ground	Oval field, pitch, pavilion and seating.
+348	Athletics track	Oval track, infield and spectator stands.
+349	Indoor sports hall	Large roofed structure with court markings and changing facilities.
+350	Public swimming pool	Pool deck, water facilities, locker rooms and spectator areas.
+351	Aquatic sports centre	Multiple pools, diving structures and larger facilities.
+352	Stadium	Major sports venue, stands, lighting towers and event access roads.
+353	Indoor arena	Large enclosed entertainment and sports building.
+354	Exhibition centre	Large halls, display spaces and event plaza.
+355	Convention centre	Multiple conference halls, hotels and transport connections.
+356	Theatre	Decorative performance building with entry plaza.
+357	Concert hall	Large acoustic performance building and public square.
+358	Cinema complex	Multiple screening halls, signage and retail frontage.
+359	Art museum	Distinctive cultural landmark with galleries and sculpture gardens.
+360	History museum	Heritage architecture, exhibition rooms and public access.
+361	Cultural centre	Community performance and education building.
+362	Public amphitheatre	Open-air stepped seating, stage and landscaped surrounds.
+363	Zoo	Multiple animal habitats, visitor paths and service facilities.
+364	Aquarium	Large aquatic exhibition building with distinctive glass architecture.
+365	Theme park	Rides, themed streets, attractions and service buildings.
+366	Water park	Pools, slides, water attractions and visitor facilities.
+
+18. RELIGIOUS, MEMORIAL AND HERITAGE INFRASTRUCTURE
+
+These assets are useful for cultural identity and architectural variety.
+
+No.	Asset	Appearance and role
+367	Small local place of worship	Compact community building with region-specific architectural identity.
+368	Large religious complex	Multiple halls, gathering areas, courtyards and distinctive roofs or towers.
+369	Historic cathedral	Monumental stone structure, towers, stained-glass windows and plaza.
+370	Historic mosque	Courtyard, domes, minarets and patterned architectural surfaces.
+371	Temple complex	Decorative entrance towers, courtyards, sculptural façades and ceremonial paths.
+372	Monastery	Quiet enclosed complex, gardens and historic buildings.
+373	Memorial monument	Sculptural landmark with landscaped square.
+374	War or public memorial	Monumental stonework, inscriptions and ceremonial space.
+375	Heritage district infrastructure	Cobblestone streets, restored façades, plazas and preservation features.
+376	Historic gate or arch	Decorative entrance structure that marks a district or city boundary.
+377	Cemetery	Landscaped burial grounds, paths and service building.
+378	Crematorium	Low-profile facility with gardens and specialised building services.
+
+19. TOURISM AND CITY LANDMARKS
+
+No.	Asset	Appearance and effect
+379	Observation tower	Tall tower with viewing deck and night lighting.
+380	Ferris wheel	Large illuminated wheel beside a leisure district.
+381	Monumental fountain	Large decorative water installation in a civic plaza.
+382	Landmark skyscraper	Signature high-rise with unique silhouette and façade treatment.
+383	Historic palace	Decorative landmark with landscaped entrance and courtyards.
+384	Grand city gate	Monumental gateway, towers and architectural ornamentation.
+385	Landmark bridge	Distinctive suspension, cable-stayed, arch or illuminated bridge.
+386	Coastal boardwalk	Timber or stone promenade with restaurants and viewing points.
+387	Marina	Boat berths, waterfront restaurants, small docks and promenade.
+388	Resort complex	Hotels, pools, gardens and recreational facilities.
+389	Tourist information centre	Visitor services, ticketing and maps.
+390	Scenic viewpoint	Elevated platform, railings, seating and landscape lighting.
+391	Botanical attraction	Large visitor-oriented garden with special landscaping.
+392	Theme-based landmark district	Collection of regionally themed buildings, attractions and public spaces.
+
+20. COASTAL, RIVER AND FLOOD-PROTECTION INFRASTRUCTURE
+
+No.	Asset	Purpose and appearance
+393	Sea wall	Reinforced coastal wall with promenade or maintenance access.
+394	Storm surge barrier	Large engineered gate system protecting coastal districts.
+395	Breakwater	Offshore barrier that reduces wave energy; stone or concrete structures.
+396	Coastal dike	Raised earthen or engineered embankment with grass slopes.
+397	Flood barrier wall	Concrete or steel protection around vulnerable urban areas.
+398	River levee	Raised riverbank to limit overflowing water.
+399	Flood control canal	Engineered channel for excess water.
+400	Water gate complex	Gates and control buildings for regulating water levels.
+401	Coastal drainage pumping station	Large pumps, flood gates and discharge structures.
+402	Mangrove restoration zone	Coastal vegetation that provides habitat and natural shoreline protection.
+403	Artificial island	Reclaimed land with seawalls, drainage and future development space.
+404	Coastal observation station	Weather sensors, water-level instruments and monitoring equipment.
+
+Gameplay: These structures should reduce flood risk but require construction investment, maintenance and suitable terrain. Protection should never be completely perfect.
+
+21. CONSTRUCTION, MAINTENANCE AND MUNICIPAL SUPPORT
+
+A city needs the ability to build, inspect, repair and replace its infrastructure.
+
+No.	Asset	Purpose and appearance
+405	Municipal construction yard	Stores bulldozers, excavators, road rollers and materials.
+406	Road repair depot	Stores repair vehicles, asphalt and maintenance equipment.
+407	Building inspection office	Building inspection, permits and safety administration.
+408	Water maintenance depot	Stores pipe repair equipment and water service vehicles.
+409	Electricity maintenance depot	Stores utility vehicles, cables and electrical equipment.
+410	Railway maintenance depot	Stores rail repair machinery and track equipment.
+411	Public fleet garage	Houses municipal vehicles, buses and service trucks.
+412	Snow and storm response depot	Stores ploughs, grit, storm equipment and emergency vehicles.
+413	Emergency supply warehouse	Stores emergency food, water, medical supplies and equipment.
+414	Infrastructure testing laboratory	Tests water, construction materials and road condition.
+415	Construction material storage yard	Stores sand, stone, steel, timber and other materials.
+416	Demolition and recycling facility	Processes building debris and salvages materials.
+417	Worker training centre	Trains engineers, technicians and municipal workers.
+
+Gameplay: Maintenance depots should reduce repair time and improve the condition of nearby infrastructure. Without maintenance, roads deteriorate, pipes leak, equipment fails and service efficiency falls.
+
+22. ADVANCED, SMART-CITY AND FUTURISTIC INFRASTRUCTURE
+
+These are late-game assets. They should require advanced technology, specialist materials, high electricity demand or research.
+
+No.	Asset	Gameplay and visual design
+418	Autonomous vehicle control centre	Coordinates self-driving transport and traffic; modern glass building with sensor arrays.
+419	Smart traffic management centre	Coordinates signal timings, traffic sensors and road network information.
+420	Autonomous public transport depot	Stores and charges driverless buses or shuttles.
+421	Automated metro control centre	Supervises automated train systems.
+422	Smart utility distribution hub	Balances electricity, water and other network resources.
+423	Advanced battery research centre	Develops better storage technologies; modern laboratory architecture.
+424	Hydrogen production plant	Produces hydrogen for transport and industry; storage vessels and processing structures.
+425	Hydrogen refuelling station	Supplies hydrogen vehicles; compact industrial station.
+426	Carbon capture plant	Captures industrial emissions; pipes, towers and processing buildings.
+427	Carbon storage facility	Stores captured carbon; monitoring buildings and technical access.
+428	Desalination research centre	Develops advanced water treatment technology.
+429	Vertical farming tower	Produces crops in multi-storey indoor facilities.
+430	Automated freight terminal	Uses robotic vehicles and cranes to move cargo.
+431	Drone logistics hub	Handles delivery drones, charging pads and package sorting.
+432	Drone emergency centre	Dispatches emergency drones for inspection and monitoring.
+433	Smart street network	Adds sensors, connected lighting and automated monitoring to roads.
+434	High-speed rail terminal	Large advanced station connected to high-speed rail.
+435	Space research centre	Supports advanced aerospace research; specialised laboratory campus.
+436	Spaceport	Large launch and support complex with restricted access and distant safety zones.
+437	Advanced robotics research campus	Develops autonomous machines and industrial robots.
+438	Artificial intelligence research centre	Advanced computing and research building; very high power demand.
+439	Fusion research facility	Late-game experimental power infrastructure.
+440	Futuristic megastructure transport hub	Multi-level automated hub linking metro, rail, bus and aerial transport.
+441	Climate research centre	Monitors climate, weather and environmental systems.
+442	Disaster prediction centre	Integrates weather, flood, fire and infrastructure sensors.
+
+23. INFRASTRUCTURE SKIN AND ARCHITECTURAL SYSTEM
+
+A major feature should be the ability to change the appearance of infrastructure without changing its basic capacity.
+
+For example, a four-lane road can have several architectural skins while remaining the same four-lane road mechanically.
+
+Suggested visual themes
+
+Theme	Visual identity	Best suited for
+Modern international	Glass, concrete, clean metal and neutral colours	Business districts and new cities
+European historic	Stone, brick, decorative iron, warm lamps	Old towns and heritage centres
+Tropical coastal	Palm trees, light paving, shaded structures	Coastal and tropical cities
+South Asian urban	Dense shopfronts, mixed materials, colourful signs and strong street activity	High-density mixed-use districts
+East Asian modern	Compact architecture, clean signage, detailed transit structures	Dense technology-oriented districts
+Mediterranean	Pale stone, warm colours, tiled roofs and courtyards	Coastal and historic districts
+Nordic	Timber, dark metal, simple forms and winter-ready structures	Cold regions
+Desert modern	Sand-coloured concrete, shaded walkways and solar structures	Dry climates
+Industrial	Steel, exposed pipes, large concrete structures and functional lighting	Factories and logistics zones
+Futuristic	Smart glass, illuminated surfaces, clean geometry and automated equipment	Advanced districts
+Eco-city	Timber, green roofs, natural materials and visible plants	Sustainable districts
+Luxury	Premium stone, refined lighting, fountains and decorative landscaping	High-value districts
+
+Visual upgrade levels
+
+Level	Appearance	Mechanical meaning
+Level 1	Basic materials, simple lighting	Entry-level capacity
+Level 2	Cleaner surfaces, improved structure	Reliability improvement
+Level 3	Modern materials and better equipment	Capacity or efficiency improvement
+Level 4	Premium finishes and detailed landscaping	Usually visual and land-value benefits
+Level 5	Futuristic materials and automation	Advanced capacity or efficiency
+
+Do not force every building to have five levels. Some should have two or three practical upgrades; others can have many.
+
+24. HOW THE INFRASTRUCTURE SYSTEMS CONNECT
+
+This is one of the most important parts of your city-builder design. Each building should affect other systems.
+
+Electricity
+
+Power plants
+
+Coal · Gas · Nuclear · Hydro · Solar · Wind · Geothermal
+
+Transmission lines and substations
+
+District power distribution
+
+Homes
+
+Factories
+
+Transport
+
+Public services
+
+Water
+
+Natural water source
+
+River · Lake · Reservoir · Groundwater · Sea
+
+Water intake and treatment
+
+Pumps, storage tanks and water pipes
+
+Homes · Industries · Services · Commercial buildings
+
+Sewers and wastewater treatment
+
+Discharge or reclaimed-water reuse
+
+Road and public transport network
+
+Road network and district connections
+
+Bus and BRT
+
+Tram and light rail
+
+Metro and rail
+
+Airport and port
+
+Passenger and freight movement
+
+Employment · Tourism · Commerce · Population growth
+
+Public services
+
+Fire service
+
+Fire risk and response time
+
+Police
+
+Crime and public safety
+
+Healthcare
+
+Health and disease
+
+Education
+
+Skills and productivity
+
+Happiness · Safety · Health · Education · Land value
+
+Population growth and higher-density development
+
+25. THE CORE SIMULATION RULES
+
+The catalogue becomes much more useful when each asset participates in a working simulation.
+
+Rule 1: Buildings need access
+
+Most buildings should require a valid road or designated transport connection. Some need rail, port, airport or pedestrian access as well.
+
+Rule 2: Utilities have physical networks
+
+Power, water, sewage and digital services should not simply work everywhere on the map. They should have connected networks, finite capacity, possible outages and maintenance requirements.
+
+Rule 3: Services have coverage and capacity
+
+A hospital may be close to a district but still overcrowded. A fire station may be nearby but unable to respond quickly because of traffic.
+
+Track both distance and service availability.
+
+Rule 4: Roads have more than one statistic
+
+Track:
+
+* Maximum speed.
+* Practical traffic capacity.
+* Current traffic.
+* Congestion.
+* Noise.
+* Pollution.
+* Road condition.
+* Public transport priority.
+* Pedestrian safety.
+* Maintenance cost.
+
+Rule 5: Infrastructure affects land value
+
+Parks, schools, healthcare, safety, public transport and clean utilities should increase local desirability.
+
+Noise, pollution, traffic, flooding, waste and industrial hazards should reduce it.
+
+Rule 6: Infrastructure must deteriorate
+
+Every asset should have a condition value from 0–100.
+
+A possible system:
+
+Condition	State	Effect
+90–100	Excellent	Full efficiency
+70–89	Good	Normal operation
+50–69	Worn	Slightly higher breakdown chance
+30–49	Poor	Reduced capacity and performance
+10–29	Critical	High failure risk
+0–9	Failed	Out of operation until repaired
+
+Rule 7: Construction should have stages
+
+A large infrastructure project should not appear instantly. Use:
+
+* Planning and land acquisition.
+* Site preparation.
+* Foundation and underground works.
+* Main structure construction.
+* Equipment installation.
+* Testing and connection.
+* Opening and operation.
+
+Rule 8: Cities need regional differences
+
+Use climate, terrain, land availability, population density and resources to influence infrastructure decisions.
+
+For example, a mountain city might depend more on tunnels, retaining walls and cable transport, whereas a coastal city might need ports, sea walls, flood gates and desalination.
+
+26. RECOMMENDED BUILDING DATA STRUCTURE
+
+Every infrastructure asset should have a consistent data definition in your game database.
+
+Field	Meaning
+id	Unique building identifier
+name	Display name
+category	Road, power, water, transport, service, industry, etc.
+subCategory	More specific grouping
+footprintWidth	Width in tiles
+footprintHeight	Height in tiles
+buildCost	Initial construction cost
+monthlyUpkeep	Operating maintenance
+constructionTime	Days or game ticks to complete
+capacity	Main output or service capacity
+demand	Resources consumed
+coverageRadius	Service area
+roadAccessRequired	Whether road access is mandatory
+powerRequired	Electricity requirement
+waterRequired	Water requirement
+sewageRequired	Wastewater connection requirement
+pollution	Pollution output
+noise	Noise output
+landValueEffect	Local land-value impact
+happinessEffect	Population happiness impact
+lifespan	Expected service life
+condition	Current asset condition
+upgradeLevels	Available improvement paths
+visualSkin	Selected architectural appearance
+animationSet	Smoke, water, vehicles, lights, machinery, etc.
+unlockRequirement	Population, research, resources or milestone
+connectionTypes	Network types it connects to
+
+27. FINAL SYSTEM CHECKLIST
+
+This is the condensed master checklist of the infrastructure families covered above.
+
+Implementation tracker
+
+0/22 complete
+
+Roads and street network
+
+30 items
+
+Road furniture and street infrastructure
+
+22 items
+
+Public transport
+
+42 items
+
+Airport and aviation
+
+15 items
+
+Electricity and energy
+
+25 items
+
+Water supply
+
+16 items
+
+Sewage and drainage
+
+20 items
+
+Waste and recycling
+
+15 items
+
+Digital and communication
+
+15 items
+
+Emergency and police
+
+18 items
+
+Healthcare
+
+14 items
+
+Education and research
+
+16 items
+
+Government
+
+10 items
+
+Industry and logistics
+
+42 items
+
+Agriculture
+
+14 items
+
+Parks and environment
+
+26 items
+
+Sports and culture
+
+26 items
+
+Religion, memorials and heritage
+
+12 items
+
+Tourism and landmarks
+
+14 items
+
+Coastal and flood protection
+
+12 items
+
+Construction and maintenance
+
+13 items
+
+Advanced and futuristic infrastructure
+
+25 items
+
+Reference material used: TheoTown overview and transport systems⁠￼ · SimCity BuildIt official features⁠￼ · BuildCity systems and infrastructure⁠￼ · Citybound open-source project⁠￼.
+
+This gives you a unified infrastructure foundation: roads, transport, utilities, public services, industry, environment, municipal operations, tourism and advanced technology, with the proposed metrics and visual design direction needed to turn the catalogue into actual game assets.
