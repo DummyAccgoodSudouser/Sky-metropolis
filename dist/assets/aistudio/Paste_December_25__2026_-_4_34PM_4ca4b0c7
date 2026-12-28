@@ -1,0 +1,1804 @@
+COMPLETE CITY-BUILDER INFRASTRUCTURE ENCYCLOPEDIA
+
+Extremely Detailed Infrastructure Types, Functions, Variations, Tiers, Skins, Upgrades, Dependencies and Simulation Behaviour
+
+PURPOSE
+
+This document defines an extensive infrastructure system for a comprehensive city-building and city-management simulation inspired by the breadth of TheoTown, SimCity BuildIt, BuildCity.io and Citybound.
+
+The objective is to catalogue infrastructure from the smallest streetlight, drain and bus stop to massive international airports, regional railway systems, nuclear power stations, metropolitan hospitals, industrial ports and advanced futuristic infrastructure.
+
+Every infrastructure asset should be treated as an actual part of the city simulation. It should have a physical presence, a specific purpose, construction requirements, operational behaviour, capacity, maintenance requirements, visual appearance, upgrade possibilities, resource dependencies and relationships with other infrastructure.
+
+Infrastructure must not exist only as decorative buildings. A water treatment plant should process water. A power station should generate electricity. A road should transport vehicles. A railway station should handle passengers or freight. A hospital should treat patients. A fire station should respond to fires. A factory should consume resources and produce goods.
+
+The simulation should make infrastructure interconnected, so the condition and performance of one system can affect several other systems.
+
+==================================================
+SECTION 1. INFRASTRUCTURE CLASSIFICATION
+
+1.1 TRANSPORT INFRASTRUCTURE
+
+Transport infrastructure includes every physical facility and network used to move people, vehicles, goods and services.
+
+It includes local streets, residential roads, collector roads, arterial roads, boulevards, expressways, motorways, highways, interchanges, bridges, tunnels, railway tracks, metro lines, tram tracks, bus routes, bus stops, bus terminals, railway stations, airports, ports, ferry terminals, bicycle paths, pedestrian networks, parking facilities, vehicle depots and traffic-control systems.
+
+Transport infrastructure should be divided into several functional groups.
+
+The first group is private road transportation. This includes streets, roads, highways, parking facilities, intersections and vehicle-access infrastructure.
+
+The second group is public transportation. This includes buses, trams, trolleybuses, metro systems, underground railways, elevated railways, commuter trains, intercity trains, high-speed railways, monorails and other mass-transit systems.
+
+The third group is aviation infrastructure. This includes airstrips, regional airports, international airports, runways, taxiways, terminals, hangars, control towers, cargo terminals, heliports and airport emergency facilities.
+
+The fourth group is maritime infrastructure. This includes docks, marinas, harbours, ports, container terminals, cruise terminals, passenger ferry stations, cargo ship terminals, canals and navigation facilities.
+
+The fifth group is pedestrian and cycling infrastructure. This includes footpaths, pavements, pedestrian zones, cycle tracks, bridges, underpasses, public squares and bicycle parking.
+
+The sixth group is logistics and freight transportation. This includes freight railways, warehouses, distribution centres, container yards, cargo airports, industrial loading facilities and regional shipping networks.
+
+Every transportation facility should have an influence on accessibility, travel time, transport capacity, traffic congestion, economic activity, land value, pollution, safety and urban development.
+
+1.2 ENERGY INFRASTRUCTURE
+
+Energy infrastructure includes facilities that produce, transmit, distribute, store and manage electricity and other energy sources.
+
+It includes wind turbines, wind farms, solar panels, solar farms, coal power stations, oil power stations, gas power stations, hydroelectric dams, geothermal stations, biomass stations, nuclear power stations, fusion plants, substations, transformers, transmission towers, underground cables, battery facilities, backup generators, smart-grid control centres and local microgrids.
+
+The system should distinguish between energy production, energy storage, energy transmission and energy consumption.
+
+A power plant produces energy, but its electricity must still reach consumers through a functioning network.
+
+A city can have sufficient generation capacity and still experience local shortages if transmission lines or substations are overloaded or disconnected.
+
+Energy facilities should have generation capacity, operating costs, fuel requirements, pollution levels, reliability, construction costs, land requirements and failure risks.
+
+1.3 WATER INFRASTRUCTURE
+
+Water infrastructure includes every facility responsible for collecting, treating, storing, transporting, distributing and monitoring water.
+
+It includes wells, groundwater extraction systems, river intakes, lake intakes, reservoirs, dams, pumping stations, water towers, treatment plants, filtration facilities, desalination plants, water pipelines, pressure-control stations, water-quality laboratories, rainwater collection systems and recycling facilities.
+
+Water should be simulated as a network rather than simply as a citywide numerical supply.
+
+The network should have sources, storage facilities, pipes, pumping stations, treatment facilities and consumers.
+
+Different neighbourhoods should receive water according to network connectivity, available pressure, pipe capacity, water quality and total demand.
+
+1.4 SEWAGE AND WASTEWATER INFRASTRUCTURE
+
+This category includes underground sewer networks, wastewater collection pipes, sewer pumping stations, sewage outlets, treatment plants, biological treatment facilities, industrial wastewater facilities, sludge-processing plants, recycled-water facilities, monitoring stations and discharge facilities.
+
+The system should simulate wastewater generation by households, commercial buildings, factories, hospitals and other facilities.
+
+Untreated wastewater should create environmental and public-health consequences if it is released improperly.
+
+Advanced treatment should reduce pollution and potentially produce reusable water.
+
+1.5 WASTE MANAGEMENT INFRASTRUCTURE
+
+Waste infrastructure includes collection points, waste bins, garbage depots, collection vehicle facilities, transfer stations, landfills, recycling centres, composting facilities, incinerators, waste-to-energy plants, electronic-waste centres, construction-waste facilities and hazardous-waste treatment facilities.
+
+The system should distinguish household waste, commercial waste, industrial waste, organic waste, recyclable materials, electronic waste and hazardous materials.
+
+Every waste type should have different collection, transportation, processing and disposal requirements.
+
+1.6 EMERGENCY AND PUBLIC SAFETY INFRASTRUCTURE
+
+This category includes fire stations, police stations, ambulance stations, emergency dispatch centres, rescue stations, fire headquarters, police headquarters, emergency training academies, disaster-management centres, civil-defence facilities, rescue helicopter bases, emergency shelters and specialised response facilities.
+
+The system should simulate incidents, response times, available personnel, available vehicles, coverage areas, incident severity and simultaneous emergency demand.
+
+1.7 HEALTHCARE INFRASTRUCTURE
+
+Healthcare infrastructure includes first-aid stations, clinics, community health centres, general hospitals, specialist hospitals, trauma centres, maternity hospitals, children’s hospitals, infectious-disease facilities, rehabilitation centres, medical laboratories, blood banks, research hospitals, ambulance stations and public-health departments.
+
+Healthcare infrastructure should influence access to treatment, emergency survival, disease management, public health, population wellbeing and workforce productivity.
+
+1.8 EDUCATION AND RESEARCH INFRASTRUCTURE
+
+This category includes nurseries, kindergartens, primary schools, secondary schools, high schools, vocational institutes, technical colleges, universities, specialist universities, research institutes, laboratories, libraries, digital learning centres and adult education facilities.
+
+Educational infrastructure should affect literacy, educational attainment, employment opportunities, innovation, technological development and economic productivity.
+
+1.9 GOVERNMENT AND CIVIC INFRASTRUCTURE
+
+Government infrastructure includes village councils, town halls, city halls, municipal offices, regional government complexes, public works departments, tax offices, planning departments, courts, administrative centres, permit offices, emergency management offices and civic service centres.
+
+These buildings should provide actual administrative functions.
+
+Their performance may influence taxation, public spending, construction approval, infrastructure maintenance, urban planning and government efficiency.
+
+1.10 INDUSTRIAL AND ECONOMIC INFRASTRUCTURE
+
+This category includes mines, quarries, farms, factories, manufacturing plants, warehouses, industrial estates, logistics centres, processing facilities, commercial buildings, office parks, financial centres, trading facilities, markets and distribution centres.
+
+Industrial infrastructure should form a functioning production and supply-chain simulation.
+
+1.11 ENVIRONMENTAL INFRASTRUCTURE
+
+Environmental infrastructure includes parks, gardens, forests, green belts, ecological corridors, wildlife reserves, wetlands, flood barriers, retention ponds, rain gardens, pollution-monitoring stations, soil-restoration facilities, water-protection facilities and environmental research centres.
+
+These facilities should influence ecological health, air quality, water quality, biodiversity, climate resilience and land attractiveness.
+
+1.12 RECREATIONAL, CULTURAL AND TOURISM INFRASTRUCTURE
+
+This category includes stadiums, sports centres, swimming pools, theatres, museums, galleries, cinemas, amusement parks, cultural centres, religious buildings, monuments, observation towers, beaches, marinas, mountain resorts, tourist facilities and landmark structures.
+
+These facilities should influence happiness, tourism, visitor spending, cultural identity, prestige and city attractiveness.
+
+1.13 COMMUNICATION AND DIGITAL INFRASTRUCTURE
+
+This includes telephone exchanges, mobile towers, fibre networks, internet exchanges, data centres, network operations centres, public Wi-Fi facilities, smart traffic systems, digital government centres, communication satellites and smart-city control facilities.
+
+Digital infrastructure should improve communication, business efficiency, traffic management and the operation of advanced automated services.
+
+1.14 REGIONAL AND MEGAPROJECT INFRASTRUCTURE
+
+This category includes intercity highways, regional railways, international airports, large seaports, shared water systems, regional power grids, regional waste facilities, intercity logistics hubs and regional administration centres.
+
+These facilities should allow several settlements to operate as parts of a larger regional economy.
+
+==================================================
+SECTION 2. UNIVERSAL INFRASTRUCTURE LEVELS
+
+Every infrastructure family should have an upgrade and classification system.
+
+LEVEL 1: BASIC
+
+Basic infrastructure is inexpensive, compact and designed for small settlements.
+
+It should have limited capacity, simple architecture, basic equipment, modest coverage, low construction costs and relatively low maintenance requirements.
+
+Examples include dirt roads, small clinics, basic water wells, local power generators, small fire stations, simple bus stops and small waste collection points.
+
+LEVEL 2: STANDARD
+
+Standard infrastructure is appropriate for growing towns and ordinary neighbourhoods.
+
+It should provide better capacity, more reliable service, improved construction quality and moderate operating expenses.
+
+Examples include residential roads, municipal water towers, ordinary hospitals, standard police stations, local bus terminals and municipal recycling centres.
+
+LEVEL 3: ADVANCED
+
+Advanced infrastructure is designed for larger settlements and higher demand.
+
+It should support greater throughput, more users, improved efficiency, additional equipment and larger service coverage.
+
+Examples include arterial roads, larger hospitals, advanced sewage plants, district fire stations, railway stations and industrial distribution centres.
+
+LEVEL 4: METROPOLITAN
+
+Metropolitan infrastructure should support high-density urban environments.
+
+It should have substantial capacity, multiple operational units, advanced monitoring systems and greater resilience.
+
+Examples include metropolitan hospitals, large metro interchanges, major electricity substations, metropolitan fire headquarters and large waste-processing complexes.
+
+LEVEL 5: REGIONAL
+
+Regional infrastructure should serve several cities or large geographical areas.
+
+It should have substantial construction requirements, complex management, regional connections and major operating expenses.
+
+Examples include international airports, large freight ports, regional water reservoirs, high-speed railway terminals and regional power networks.
+
+LEVEL 6: FUTURISTIC OR EXPERIMENTAL
+
+This level should represent advanced technologies and late-game infrastructure.
+
+Examples include fusion power plants, autonomous public transport, fully automated logistics complexes, advanced water-recycling systems, underground megastructures, smart-city command centres and futuristic transport systems.
+
+These levels should not be confused with building skins or visual quality.
+
+A small historic fire station may have an expensive premium skin but remain a basic facility in terms of capacity.
+
+A large industrial power plant may have plain architecture but produce an enormous quantity of electricity.
+
+==================================================
+SECTION 3. TRANSPORT INFRASTRUCTURE IN DETAIL
+
+3.1 DIRT ROADS
+
+Dirt roads are the earliest and cheapest road infrastructure.
+
+They are appropriate for rural areas, agricultural settlements, undeveloped land and small construction sites.
+
+They should have low traffic capacity, low vehicle speeds, basic accessibility and minimal construction requirements.
+
+They should be affected by rain, mud, dust, flooding and poor weather.
+
+Their appearance should include exposed earth, wheel marks, irregular surfaces, roadside grass and simple drainage.
+
+Different visual variants should include dry brown dirt, red soil, sandy roads, muddy rural roads, gravel-covered dirt roads and snow-covered dirt roads.
+
+Upgrades should improve road stability, drainage and vehicle access.
+
+3.2 GRAVEL ROADS
+
+Gravel roads should serve villages, farms, industrial access routes and developing settlements.
+
+They should offer better driving conditions than dirt roads but remain inferior to properly paved streets.
+
+They should generate dust under dry conditions and require periodic maintenance.
+
+Skins should include light gravel, dark gravel, compacted stone, rural gravel with grass shoulders and industrial gravel roads.
+
+3.3 RESIDENTIAL STREETS
+
+Residential streets should provide access to individual houses, apartment blocks and small neighbourhood facilities.
+
+They should have relatively low traffic capacity and moderate vehicle speeds.
+
+They should include pavement options, streetlights, trees, parking spaces, pedestrian crossings and roadside drainage.
+
+Residential road variants should include narrow village streets, suburban streets, apartment-district streets, tree-lined streets and premium residential streets.
+
+3.4 COLLECTOR ROADS
+
+Collector roads should connect local streets to larger arterial roads.
+
+They should collect traffic from several residential areas and distribute it towards commercial and industrial districts.
+
+Their capacity should be greater than ordinary residential streets.
+
+They should support bus routes, pedestrian crossings, bicycle lanes and traffic signals.
+
+Possible skins include ordinary two-lane collectors, tree-lined collectors, commercial collectors and landscaped urban collectors.
+
+3.5 ARTERIAL ROADS
+
+Arterial roads should provide major connections between city districts.
+
+They should handle significant traffic volumes and connect residential areas, commercial centres, industrial zones and transport terminals.
+
+They should have higher capacity, more complex intersections and controlled access.
+
+Their upgrades should include additional lanes, improved signals, dedicated bus lanes, bicycle infrastructure, intelligent traffic management and pedestrian overpasses.
+
+3.6 BOULEVARDS
+
+Boulevards should combine transportation with public-space design.
+
+They should have landscaped medians, decorative lighting, wide pavements, trees, cycling paths and attractive street furniture.
+
+They should contribute to neighbourhood appearance and land value.
+
+Their functional capacity should depend on lane configuration, intersection spacing and traffic-management systems.
+
+Visual variants should include European boulevards, modern metropolitan boulevards, tropical palm boulevards, historic ceremonial avenues and eco-friendly green boulevards.
+
+3.7 EXPRESSWAYS AND HIGHWAYS
+
+Expressways should enable relatively uninterrupted high-speed movement.
+
+Highways should connect large districts, cities and regional destinations.
+
+They should have limited direct access, controlled entrances and exits, ramps, interchanges, safety barriers and maintenance facilities.
+
+Different configurations should include two-lane rural highways, four-lane divided highways, six-lane motorways, eight-lane urban expressways and large regional corridors.
+
+Upgrades should include smart traffic management, electronic toll collection, emergency communication systems, weather monitoring and improved road surfaces.
+
+3.8 ELEVATED ROADS
+
+Elevated roads should carry traffic above ground-level infrastructure.
+
+They should be useful where existing buildings, railways, rivers or difficult terrain make ordinary roads impractical.
+
+Their disadvantages should include high construction costs, visual impact, noise and structural maintenance.
+
+Skins should include concrete elevated highways, steel structures, landscaped elevated roads and futuristic elevated road systems.
+
+3.9 UNDERGROUND ROADS
+
+Underground roads should carry traffic through tunnels beneath the city.
+
+They should preserve surface space and bypass congested districts.
+
+They should require expensive excavation, ventilation, lighting, drainage, emergency exits and safety systems.
+
+Possible upgrades should include automatic incident detection, improved ventilation, intelligent traffic control and emergency-response access.
+
+3.10 INTERSECTIONS
+
+Intersections should include T-junctions, four-way junctions, multi-road junctions, roundabouts, signalised junctions, grade-separated junctions and highway interchanges.
+
+Each intersection should have a traffic-handling capacity and should influence congestion, accidents, travel time and pedestrian safety.
+
+Signalised intersections should operate according to traffic volumes, pedestrian demand, public transport priority and emergency vehicle requirements.
+
+3.11 BRIDGES
+
+Bridges should cross rivers, valleys, roads, railways and other obstacles.
+
+Different bridge classes should include wooden bridges, stone bridges, concrete beam bridges, steel truss bridges, suspension bridges, cable-stayed bridges, railway bridges, pedestrian bridges and large highway bridges.
+
+Each bridge should have structural capacity, construction cost, maintenance requirements, load restrictions and environmental effects.
+
+Visual skins should include traditional stone, industrial steel, modern concrete, illuminated architectural bridges and futuristic designs.
+
+3.12 TUNNELS
+
+Tunnels should pass through mountains, beneath rivers and under developed urban areas.
+
+They should include road tunnels, railway tunnels, pedestrian tunnels, metro tunnels and utility tunnels.
+
+They should require excavation, ventilation, lighting, drainage, structural support, monitoring and emergency exits.
+
+==================================================
+SECTION 4. PUBLIC TRANSPORT INFRASTRUCTURE
+
+4.1 BUS STOPS
+
+Bus stops should be the smallest passenger infrastructure.
+
+They should allow passengers to board and leave buses.
+
+Their capacity should depend on passenger space, service frequency, nearby routes and pedestrian access.
+
+Basic stops should be simple roadside signs.
+
+Improved stops should include shelters, benches, lighting, route information and weather protection.
+
+Advanced stops should include digital arrival displays, accessibility facilities, ticket machines, charging points and real-time information.
+
+Premium skins should include glass shelters, architectural shelters, green roofs, historical shelters and futuristic digital shelters.
+
+4.2 BUS TERMINALS
+
+Bus terminals should serve multiple routes and handle more passengers than ordinary stops.
+
+They should have several boarding platforms, passenger waiting areas, ticketing facilities, toilets, information systems, staff areas and vehicle circulation space.
+
+Larger terminals should include multiple route levels, express services, intercity connections and retail facilities.
+
+Their capacity should depend on platforms, buses per hour, passenger waiting space and route frequency.
+
+4.3 BUS DEPOTS
+
+Bus depots should store, maintain, clean, charge and dispatch buses.
+
+They should include vehicle parking, workshops, maintenance equipment, fuel facilities, staff rooms and dispatch systems.
+
+Electric bus depots should include charging infrastructure and sufficient electrical capacity.
+
+4.4 BUS VARIATIONS
+
+Bus types should include small minibuses, ordinary city buses, articulated buses, double-decker buses, electric buses, hybrid buses, hydrogen buses, school buses, express coaches, intercity coaches and luxury coaches.
+
+Each bus type should have passenger capacity, operating cost, speed, energy consumption, emissions and purchase cost.
+
+4.5 TRAM INFRASTRUCTURE
+
+Trams should operate on dedicated or shared tracks.
+
+The infrastructure should include tracks, platforms, stops, depots, maintenance facilities, power connections, signalling and crossings.
+
+Tram systems should be especially effective in dense urban districts.
+
+Possible upgrades should include dedicated right-of-way, longer platforms, higher-capacity trams, signal priority and improved station access.
+
+4.6 METRO AND SUBWAY INFRASTRUCTURE
+
+Metro systems should move large numbers of passengers through dense cities.
+
+They should include underground tracks, elevated tracks, stations, entrances, platforms, interchange facilities, depots, control centres, ventilation systems, emergency exits and electrical supply.
+
+Stations should have different sizes and designs.
+
+Small stations should serve local neighbourhoods.
+
+Medium stations should serve district centres.
+
+Large stations should connect several lines.
+
+Central interchange stations should handle major passenger transfers.
+
+Station skins should include historic underground stations, modern minimalist stations, glass-and-steel stations, premium marble stations, colourful themed stations and futuristic illuminated stations.
+
+Metro performance should depend on line frequency, train capacity, track layout, station capacity, transfer time and passenger demand.
+
+4.7 RAILWAY INFRASTRUCTURE
+
+Railway infrastructure should include tracks, stations, bridges, tunnels, depots, signalling, control centres, level crossings and maintenance facilities.
+
+Different rail services should include local passenger trains, commuter trains, intercity trains, high-speed trains, regional trains and freight trains.
+
+Passenger railways should connect residential areas, business districts and regional destinations.
+
+Freight railways should connect factories, warehouses, ports, mines and industrial areas.
+
+4.8 MONORAIL AND MAGLEV
+
+Monorails should provide elevated transport on specialised tracks.
+
+Maglev systems should represent advanced high-speed transport.
+
+Both should have unique construction costs, station requirements, operating costs and capacity characteristics.
+
+Their appearance should be distinct from ordinary railways.
+
+4.9 AIRPORT INFRASTRUCTURE
+
+Airports should be complete transportation complexes.
+
+They should include runways, taxiways, aprons, terminals, gates, control towers, hangars, maintenance facilities, fuel systems, baggage facilities, cargo terminals, airport security, emergency response and ground transport connections.
+
+A small airstrip should handle limited aviation activity.
+
+A regional airport should handle domestic passenger traffic.
+
+An international airport should have greater passenger capacity, larger terminals and customs facilities.
+
+A global airport hub should support multiple runways, extensive cargo operations, several terminals and high passenger throughput.
+
+Airport upgrades should include additional runways, larger terminals, automated baggage systems, improved passenger processing, better ground transport, cargo capacity and advanced air-traffic coordination.
+
+Airport skins should include rural airfields, traditional terminals, modern glass terminals, coastal airports, desert airports, large international airports and futuristic aviation complexes.
+
+4.10 HELIPORTS
+
+Heliports should support helicopter operations.
+
+They should include rooftop landing areas, ground-level helipads, hospital helipads, police aviation bases, rescue helicopter stations and transport heliports.
+
+Their value should depend on location, accessibility, flight capacity and emergency or passenger demand.
+
+4.11 PORTS AND MARITIME TRANSPORT
+
+Ports should include small docks, fishing harbours, ferry terminals, commercial ports, container ports, cruise terminals, cargo terminals, shipyards, marinas and naval facilities.
+
+A small dock should handle local boats.
+
+A ferry terminal should move passengers across waterways.
+
+A cargo port should handle regional trade.
+
+A container port should support large-scale international logistics.
+
+Port infrastructure should include cranes, loading equipment, customs facilities, warehouses, container yards, shipping channels, navigation systems and road or railway connections.
+
+==================================================
+SECTION 5. ENERGY INFRASTRUCTURE
+
+5.1 WIND ENERGY
+
+Small wind turbines should provide local renewable electricity.
+
+Wind farms should contain multiple turbines and generate larger quantities of electricity.
+
+Offshore wind farms should require coastal or marine locations and specialised construction.
+
+Wind generation should depend on wind conditions, turbine quality, available space and equipment efficiency.
+
+Skins should include traditional windmills, small modern turbines, large white turbines, offshore turbines and futuristic turbines.
+
+5.2 SOLAR ENERGY
+
+Solar infrastructure should include rooftop panels, small solar fields, large solar farms, concentrated solar facilities and advanced solar installations.
+
+Generation should depend on sunlight, weather, shading, panel condition and installed capacity.
+
+Battery storage should allow excess energy to be stored and used later.
+
+Solar skins should include rooftop installations, rural solar fields, desert solar farms, urban solar canopies and futuristic solar arrays.
+
+5.3 COAL POWER PLANTS
+
+Coal plants should generate large amounts of electricity through fuel combustion.
+
+They should require coal deliveries, water, maintenance, transmission connections and pollution management.
+
+They should generate air pollution, ash and environmental consequences.
+
+Their appearance should include industrial buildings, cooling systems, chimneys, conveyors and storage yards.
+
+5.4 OIL AND GAS POWER PLANTS
+
+Oil plants should generate electricity using petroleum fuels.
+
+Gas plants should offer flexible electricity generation and should be able to respond to changing demand.
+
+Both should require fuel supply chains and maintenance.
+
+Their operational costs should depend on fuel availability and prices.
+
+5.5 HYDROELECTRIC POWER
+
+Hydroelectric plants should generate electricity through flowing or stored water.
+
+Their output should depend on water availability, dam capacity, river conditions and installed turbine capacity.
+
+Large dams should also influence reservoirs, flooding, ecosystems and downstream water availability.
+
+5.6 GEOTHERMAL ENERGY
+
+Geothermal facilities should use underground heat.
+
+They should be restricted by geographical suitability and should require specialised construction.
+
+They should provide relatively stable renewable electricity where suitable geological conditions exist.
+
+5.7 BIOMASS ENERGY
+
+Biomass plants should consume organic material.
+
+They should connect with agriculture, forestry, waste processing and transportation systems.
+
+Fuel availability and transport costs should affect production.
+
+5.8 NUCLEAR POWER
+
+Nuclear plants should provide very high electricity generation.
+
+They should require specialised construction, trained staff, extensive safety systems, cooling infrastructure, monitoring and emergency planning.
+
+Their operation should include maintenance cycles, safety checks, fuel management and waste handling.
+
+They should have a high construction cost and substantial consequences if safety systems fail.
+
+5.9 FUSION POWER
+
+Fusion power should represent advanced late-game electricity technology.
+
+It should have extremely high potential output and advanced operational requirements.
+
+Its futuristic design may include containment structures, advanced cooling systems, research facilities and high-security monitoring.
+
+5.10 ELECTRICITY DISTRIBUTION
+
+Power generation should connect to transmission and distribution networks.
+
+The network should include high-voltage lines, substations, transformers, local distribution cables and underground electricity systems.
+
+Overloaded network segments should experience reduced reliability or outages.
+
+10.11 ENERGY STORAGE
+
+Energy storage should include small battery installations, neighbourhood batteries, industrial battery compounds, pumped hydro storage and advanced storage systems.
+
+Storage should balance production and demand.
+
+5.12 SMART GRIDS
+
+Smart grids should monitor electricity demand, identify outages, redirect electricity and improve distribution efficiency.
+
+Advanced smart-grid technology should improve network reliability without creating electricity from nothing.
+
+==================================================
+SECTION 6. WATER INFRASTRUCTURE
+
+6.1 WATER SOURCES
+
+Water sources should include groundwater wells, rivers, lakes, reservoirs, rainfall collection, desalination and imported regional water.
+
+Each source should have different environmental, geographical and financial requirements.
+
+6.2 WATER INTAKES
+
+Water intake facilities should collect water from available sources.
+
+They should have collection capacity, water-quality requirements and maintenance needs.
+
+River intakes should be affected by river pollution and water levels.
+
+Groundwater facilities should be affected by aquifer availability and extraction limits.
+
+6.3 WATER PUMPING STATIONS
+
+Pumping stations should move water through pipelines.
+
+Their capacity should depend on pump performance, available electricity, pressure requirements and network design.
+
+Multiple pumping stations may be required for large cities or difficult terrain.
+
+6.4 WATER TOWERS
+
+Water towers should store water and help maintain distribution pressure.
+
+Small towers should serve limited districts.
+
+Large towers should serve more extensive areas.
+
+Their appearance should include concrete towers, steel tanks, traditional elevated tanks, modern architectural towers and futuristic water-storage structures.
+
+6.5 WATER TREATMENT PLANTS
+
+Treatment plants should remove impurities and prepare water for consumption.
+
+Different facilities should have different treatment capabilities.
+
+Basic treatment should support ordinary municipal requirements.
+
+Advanced treatment should provide higher-quality water and handle more difficult contamination.
+
+6.6 DESALINATION
+
+Desalination should convert seawater into freshwater.
+
+It should be especially valuable in coastal or water-scarce cities.
+
+Its disadvantages should include energy requirements, construction costs and environmental management of concentrated brine.
+
+6.7 WATER PIPE NETWORK
+
+The water network should include main transmission pipes, district pipes, local pipes, valves, pumps, pressure-control facilities, meters and maintenance access points.
+
+Pipe diameter and condition should determine flow capacity.
+
+Leaks should reduce available supply and create repair expenses.
+
+6.8 WATER STORAGE
+
+Storage facilities should maintain reserves during peak demand or temporary outages.
+
+Storage should be measured in usable volume and should have replenishment rates.
+
+6.9 WATER RECYCLING
+
+Recycling facilities should reuse appropriately treated wastewater for irrigation, industrial applications and other suitable uses.
+
+They should reduce demand on freshwater sources.
+
+6.10 WATER QUALITY
+
+Water quality should be influenced by source quality, treatment capability, pollution, pipe condition and maintenance.
+
+Contaminated water should affect public health and require corrective action.
+
+==================================================
+SECTION 7. SEWAGE AND DRAINAGE INFRASTRUCTURE
+
+7.1 LOCAL SEWAGE COLLECTION
+
+Local sewage pipes should collect wastewater from individual properties and connect them to larger sewer networks.
+
+7.2 MAIN SEWER NETWORK
+
+Main sewer lines should transport wastewater from multiple districts.
+
+They should have flow limits and maintenance requirements.
+
+7.3 SEWER PUMPING STATIONS
+
+Pumping stations should move wastewater through difficult terrain or long networks.
+
+They should require electricity and maintenance.
+
+7.4 PRIMARY TREATMENT
+
+Primary treatment should remove larger solids and suspended materials.
+
+7.5 SECONDARY TREATMENT
+
+Secondary treatment should use biological processes to reduce organic pollution.
+
+7.6 ADVANCED TREATMENT
+
+Advanced facilities should improve treated-water quality and allow more reuse.
+
+7.7 INDUSTRIAL WASTEWATER
+
+Factories should have suitable wastewater treatment facilities.
+
+Different industries should create different wastewater characteristics.
+
+7.8 SLUDGE PROCESSING
+
+Sludge facilities should process by-products from wastewater treatment.
+
+Possible outputs should include treated residual materials suitable for regulated disposal or appropriate reuse.
+
+7.9 STORMWATER DRAINAGE
+
+Stormwater infrastructure should include roadside drains, stormwater pipes, culverts, drainage channels, retention ponds, pumping stations, flood gates and water detention systems.
+
+Heavy rainfall should increase runoff and test the capacity of the network.
+
+Poor drainage should cause local flooding.
+
+7.10 SEPARATE AND COMBINED SEWER SYSTEMS
+
+Separate systems should carry wastewater and rainwater through different networks.
+
+Combined systems should carry both through shared infrastructure, creating different capacity and overflow-management challenges.
+
+==================================================
+SECTION 8. WASTE MANAGEMENT INFRASTRUCTURE
+
+8.1 WASTE COLLECTION POINTS
+
+Waste bins and collection points should be distributed throughout neighbourhoods.
+
+They should have limited storage capacity and require collection vehicles.
+
+8.2 GARBAGE DEPOTS
+
+Depots should store vehicles, dispatch collection routes and support maintenance.
+
+8.3 TRANSFER STATIONS
+
+Transfer stations should receive waste from local collection vehicles and consolidate it for larger transport.
+
+8.4 LANDFILLS
+
+Landfills should store residual waste.
+
+They should consume land, require environmental controls and have limited capacity.
+
+Their effects should include possible odour, groundwater risks and nearby land-value reduction if poorly managed.
+
+8.5 RECYCLING CENTRES
+
+Recycling centres should sort and process recyclable materials.
+
+They should produce reusable resources that can enter industrial supply chains.
+
+8.6 COMPOSTING PLANTS
+
+Composting facilities should process organic waste into compost.
+
+Compost should be usable in agriculture, gardens and landscaping where appropriate.
+
+8.7 INCINERATION PLANTS
+
+Incinerators should reduce waste volume through controlled combustion.
+
+They should require pollution controls and suitable operational management.
+
+8.8 WASTE-TO-ENERGY PLANTS
+
+These facilities should combine waste treatment with electricity or heat generation.
+
+Their economic performance should depend on waste supply, processing efficiency and energy demand.
+
+8.9 SPECIALISED WASTE
+
+Electronic waste, construction debris, medical waste and hazardous materials should have specialised collection and treatment requirements.
+
+==================================================
+SECTION 9. FIRE AND RESCUE INFRASTRUCTURE
+
+9.1 SMALL FIRE STATION
+
+A small fire station should serve a village or limited neighbourhood.
+
+It should have a small garage, limited personnel and a small number of vehicles.
+
+9.2 MUNICIPAL FIRE STATION
+
+A municipal station should provide normal fire response for several neighbourhoods.
+
+It should have more personnel, several vehicles and better equipment.
+
+9.3 DISTRICT FIRE HEADQUARTERS
+
+A district headquarters should coordinate several response units and handle larger incidents.
+
+9.4 METROPOLITAN FIRE HEADQUARTERS
+
+A metropolitan headquarters should coordinate large-scale fire response, specialist teams and multiple simultaneous incidents.
+
+9.5 INDUSTRIAL FIRE STATION
+
+Industrial fire stations should specialise in industrial emergencies.
+
+They should have equipment appropriate to industrial hazards.
+
+9.6 AIRPORT FIRE STATION
+
+Airport fire facilities should handle aviation-related emergencies and coordinate with airport operations.
+
+9.7 FOREST FIRE STATION
+
+Forest fire stations should protect forests and rural areas.
+
+They should use suitable vehicles, equipment and aerial response where available.
+
+9.8 WATER RESCUE STATION
+
+Water rescue facilities should handle incidents involving rivers, lakes, reservoirs and coastal areas.
+
+9.9 FIRE TRAINING ACADEMY
+
+Training facilities should improve personnel skills and operational effectiveness.
+
+9.10 FIRE CONTROL CENTRE
+
+The control centre should coordinate incident reporting, dispatch, response allocation and resource monitoring.
+
+9.11 FIRE VEHICLES
+
+Vehicle categories should include ordinary fire engines, ladder trucks, water tankers, rescue vehicles, hazardous-materials response vehicles, forest fire vehicles, airport rescue vehicles and rescue helicopters.
+
+Vehicle capacity, speed, specialist equipment and maintenance should affect performance.
+
+==================================================
+SECTION 10. POLICE AND SECURITY INFRASTRUCTURE
+
+10.1 POLICE POSTS
+
+Small posts should provide local security presence.
+
+10.2 LOCAL POLICE STATIONS
+
+These should handle ordinary neighbourhood incidents, patrols and local investigations.
+
+10.3 DISTRICT POLICE STATIONS
+
+District stations should cover larger areas and coordinate more officers.
+
+10.4 METROPOLITAN POLICE HEADQUARTERS
+
+These should coordinate citywide policing, specialist teams, traffic enforcement and major investigations.
+
+10.5 TRAFFIC POLICE FACILITIES
+
+These should manage road safety, traffic incidents and traffic enforcement.
+
+10.6 HIGHWAY PATROL FACILITIES
+
+These should monitor highway safety and respond to incidents on regional roads.
+
+10.7 FORENSIC LABORATORIES
+
+These should support investigations through evidence analysis.
+
+10.8 CYBERCRIME CENTRES
+
+These should specialise in digital investigations and cyber-related incidents.
+
+10.9 POLICE ACADEMIES
+
+These should train officers and improve operational capacity.
+
+10.10 PRISONS AND CORRECTIONAL FACILITIES
+
+Prisons should manage custody and correctional operations.
+
+Correctional centres should provide rehabilitation and reintegration programmes.
+
+10.11 COURTS
+
+Courts should support legal proceedings and judicial administration.
+
+10.12 SECURITY TECHNOLOGY
+
+Security infrastructure should include authorised surveillance systems, emergency communication networks, public-safety monitoring and traffic cameras.
+
+These systems should respect privacy and legal safeguards within the simulation.
+
+==================================================
+SECTION 11. HEALTHCARE INFRASTRUCTURE
+
+11.1 FIRST-AID POSTS
+
+These should provide basic immediate medical assistance.
+
+11.2 CLINICS
+
+Clinics should provide ordinary outpatient care and basic medical services.
+
+11.3 COMMUNITY HEALTH CENTRES
+
+These should serve larger neighbourhood populations and provide several types of primary care.
+
+11.4 GENERAL HOSPITALS
+
+Hospitals should provide inpatient care, emergency treatment, surgery, diagnostics and specialist departments.
+
+11.5 TRAUMA CENTRES
+
+Trauma centres should specialise in serious injuries and emergencies.
+
+11.6 SPECIALIST HOSPITALS
+
+Specialist facilities should include children’s hospitals, maternity hospitals, cardiac hospitals, cancer centres, neurological hospitals and infectious-disease facilities.
+
+11.7 MEDICAL RESEARCH CENTRES
+
+Research centres should improve healthcare technology and unlock advanced treatment systems.
+
+11.8 AMBULANCE STATIONS
+
+Ambulance stations should store vehicles and dispatch teams.
+
+11.9 BLOOD BANKS AND LABORATORIES
+
+These facilities should support hospital operations.
+
+11.10 PUBLIC HEALTH CENTRES
+
+Public health departments should monitor disease trends, vaccination, sanitation and population health.
+
+Healthcare performance should depend on staffing, funding, equipment, available beds, road access, water, electricity and medical supplies.
+
+==================================================
+SECTION 12. EDUCATION AND RESEARCH INFRASTRUCTURE
+
+12.1 NURSERIES AND KINDERGARTENS
+
+These should provide early childhood education and childcare.
+
+12.2 PRIMARY SCHOOLS
+
+These should provide basic education to children.
+
+12.3 SECONDARY SCHOOLS
+
+These should provide advanced general education.
+
+12.4 HIGH SCHOOLS
+
+These should provide higher-level school education.
+
+12.5 VOCATIONAL INSTITUTES
+
+These should provide practical and professional training.
+
+12.6 TECHNICAL COLLEGES
+
+These should develop technical and engineering skills.
+
+12.7 UNIVERSITIES
+
+Universities should support higher education, research, employment skills and innovation.
+
+12.8 SPECIALIST UNIVERSITIES
+
+Specialist institutions should include medical, engineering, science, agricultural, arts and technology universities.
+
+12.9 LIBRARIES
+
+Libraries should improve access to knowledge and public education.
+
+12.10 RESEARCH LABORATORIES
+
+Research laboratories should unlock technology and support industrial innovation.
+
+12.11 EDUCATIONAL PERFORMANCE
+
+Education performance should depend on capacity, accessibility, staffing, funding, facilities and quality.
+
+==================================================
+SECTION 13. GOVERNMENT AND CIVIC INFRASTRUCTURE
+
+13.1 VILLAGE COUNCILS
+
+Village councils should manage small settlements.
+
+13.2 TOWN HALLS
+
+Town halls should provide local administration.
+
+13.3 CITY HALLS
+
+City halls should coordinate municipal departments, budgets, planning and public services.
+
+13.4 METROPOLITAN ADMINISTRATION
+
+Large administrative complexes should coordinate several city departments and high workloads.
+
+13.5 PUBLIC WORKS DEPARTMENTS
+
+These should manage roads, utilities, maintenance and construction operations.
+
+13.6 PLANNING DEPARTMENTS
+
+These should manage land-use planning, zoning, construction approvals and long-term development.
+
+13.7 TAX OFFICES
+
+These should support taxation and municipal revenue administration.
+
+13.8 COURTS AND JUDICIAL ADMINISTRATION
+
+These should handle legal functions.
+
+13.9 CITIZEN SERVICE CENTRES
+
+These should provide residents with public administrative services.
+
+13.10 EMERGENCY MANAGEMENT OFFICES
+
+These should coordinate disaster planning and emergency response.
+
+==================================================
+SECTION 14. INDUSTRIAL AND ECONOMIC INFRASTRUCTURE
+
+14.1 MINES AND QUARRIES
+
+Mines should extract resources such as coal, iron, copper and other minerals.
+
+Quarries should extract stone, sand, gravel and construction materials.
+
+Their production should depend on resource deposits, equipment, workers, maintenance and transport access.
+
+14.2 AGRICULTURAL PRODUCTION
+
+Farms should produce food and raw materials.
+
+Different facilities should include crop farms, vegetable farms, orchards, livestock farms, dairy facilities, poultry farms, fish farms and greenhouses.
+
+14.3 SMALL WORKSHOPS
+
+Small workshops should produce basic goods using limited resources.
+
+14.4 MANUFACTURING FACTORIES
+
+Factories should consume input materials and produce goods.
+
+14.5 HEAVY INDUSTRY
+
+Heavy industrial complexes should produce large quantities of materials and require substantial energy, transport and workforce support.
+
+14.6 ADVANCED MANUFACTURING
+
+Advanced facilities should produce electronics, machinery, vehicles, pharmaceuticals, robotics and specialised technology.
+
+14.7 WAREHOUSES
+
+Warehouses should store goods and provide distribution capacity.
+
+Different types should include ordinary warehouses, cold storage, hazardous-material storage and automated distribution centres.
+
+14.8 LOGISTICS HUBS
+
+Logistics hubs should coordinate incoming and outgoing goods.
+
+They should connect road, rail, airport and port networks.
+
+14.9 COMMERCIAL CENTRES
+
+Commercial infrastructure should include shops, markets, shopping centres, office buildings, corporate campuses and financial districts.
+
+14.10 BUSINESS PARKS
+
+Business parks should cluster offices and companies.
+
+They should require good transport, utilities and educated workers.
+
+==================================================
+SECTION 15. PARKS AND GREEN INFRASTRUCTURE
+
+15.1 POCKET PARKS
+
+Small green spaces should serve nearby residents.
+
+15.2 PLAYGROUNDS
+
+Playgrounds should provide children’s recreation.
+
+15.3 COMMUNITY GARDENS
+
+Community gardens should provide green space and potentially small-scale food production.
+
+15.4 PUBLIC GARDENS
+
+Public gardens should provide landscaped recreation.
+
+15.5 CITY PARKS
+
+Large parks should serve wider urban populations.
+
+15.6 BOTANICAL GARDENS
+
+Botanical gardens should support plant conservation, education and tourism.
+
+15.7 URBAN FORESTS
+
+Urban forests should improve ecological quality, recreation and environmental resilience.
+
+15.8 GREEN BELTS
+
+Green belts should create protected green areas around or between settlements.
+
+15.9 NATURE RESERVES
+
+Nature reserves should protect wildlife and biodiversity.
+
+15.10 ECOLOGICAL CORRIDORS
+
+Ecological corridors should connect separated habitats.
+
+15.11 GREEN ROOFS AND WALLS
+
+Green roofs and walls should introduce vegetation into developed urban areas.
+
+15.12 PARK SKINS
+
+Park styles should include English gardens, French formal gardens, Japanese gardens, tropical gardens, Mediterranean gardens, desert gardens, alpine parks, modern urban parks and eco-wildlife parks.
+
+Park appearance and recreational performance should be separate.
+
+==================================================
+SECTION 16. SPORTS, ENTERTAINMENT AND CULTURE
+
+16.1 SPORTS GROUNDS
+
+Small sports grounds should support local physical activity.
+
+16.2 FOOTBALL STADIUMS
+
+Stadiums should host major sporting events and attract visitors.
+
+16.3 CRICKET GROUNDS
+
+Cricket facilities should support regional and national sporting events.
+
+16.4 BASKETBALL AND MULTI-SPORT ARENAS
+
+These should host sporting events and entertainment.
+
+16.5 SWIMMING COMPLEXES
+
+These should provide public recreation and competitive swimming.
+
+16.6 TENNIS CENTRES
+
+These should support local and professional tennis activities.
+
+16.7 ICE RINKS AND HOCKEY ARENAS
+
+These should provide specialist indoor sports infrastructure.
+
+16.8 THEATRES AND CONCERT HALLS
+
+These should provide cultural and entertainment services.
+
+16.9 MUSEUMS AND ART GALLERIES
+
+These should support culture, education and tourism.
+
+16.10 CINEMAS
+
+These should provide entertainment and local commercial activity.
+
+16.11 AMUSEMENT PARKS
+
+These should provide major visitor attractions.
+
+16.12 THEME PARKS AND WATER PARKS
+
+These should support tourism and entertainment.
+
+16.13 RELIGIOUS AND COMMUNITY BUILDINGS
+
+These should include different cultural and worship facilities, depending on the chosen city setting.
+
+16.14 LANDMARKS
+
+Landmarks should include towers, monuments, sculptures, historic structures, observation decks, architectural icons and ceremonial plazas.
+
+==================================================
+SECTION 17. BEACH, MOUNTAIN AND TOURISM INFRASTRUCTURE
+
+17.1 PUBLIC BEACHES
+
+Public beaches should provide recreation and tourism.
+
+17.2 BEACH PROMENADES
+
+Promenades should provide pedestrian access and commercial activity.
+
+17.3 LIFEGUARD STATIONS
+
+These should provide coastal safety and rescue coverage.
+
+17.4 MARINAS
+
+Marinas should support private boats and recreational sailing.
+
+17.5 YACHT CLUBS
+
+These should support premium recreation and tourism.
+
+17.6 PIERS AND BOARDWALKS
+
+These should provide waterfront access and entertainment.
+
+17.7 LIGHTHOUSES
+
+These should serve navigation and visual landmark purposes.
+
+17.8 MOUNTAIN LODGES
+
+These should support visitors and tourism in mountainous areas.
+
+17.9 SKI RESORTS
+
+These should provide winter tourism and sports.
+
+17.10 CABLE CARS
+
+Cable cars should connect difficult terrain and scenic destinations.
+
+17.11 MOUNTAIN RESCUE CENTRES
+
+These should support emergency operations in mountainous areas.
+
+17.12 OBSERVATION TOWERS
+
+These should provide scenic viewpoints and tourism.
+
+==================================================
+SECTION 18. TELECOMMUNICATIONS AND SMART-CITY INFRASTRUCTURE
+
+18.1 TELEPHONE EXCHANGES
+
+Telephone exchanges should manage local communication networks.
+
+18.2 MOBILE TOWERS
+
+Mobile towers should provide wireless connectivity.
+
+18.3 FIBRE NETWORKS
+
+Fibre networks should connect buildings, offices, data centres and communication exchanges.
+
+18.4 INTERNET EXCHANGES
+
+Internet exchanges should support network traffic between providers.
+
+18.5 DATA CENTRES
+
+Data centres should provide computing and storage infrastructure.
+
+18.6 NETWORK OPERATIONS CENTRES
+
+These should monitor network performance and outages.
+
+18.7 SMART TRAFFIC SYSTEMS
+
+Smart traffic systems should coordinate traffic lights and monitor road conditions.
+
+18.8 CITY CONTROL CENTRES
+
+These should monitor utilities, public services, transport and emergencies.
+
+18.9 SMART STREETLIGHTS
+
+These should adjust lighting based on conditions and operational requirements.
+
+18.10 DIGITAL GOVERNMENT CENTRES
+
+These should provide digital public services.
+
+18.11 DRONE OPERATIONS CENTRES
+
+These should manage approved drone services, inspections and emergency support.
+
+18.12 FUTURISTIC DIGITAL INFRASTRUCTURE
+
+This should include advanced communication towers, automated systems, citywide sensor networks and AI-assisted infrastructure management.
+
+==================================================
+SECTION 19. DEFENCE AND CIVIL DEFENCE INFRASTRUCTURE
+
+19.1 MILITARY BARRACKS
+
+These should provide accommodation and administrative support.
+
+19.2 MILITARY BASES
+
+These should represent large specialised defence facilities.
+
+19.3 MILITARY AIRFIELDS
+
+These should support military aviation.
+
+19.4 NAVAL BASES
+
+These should support maritime defence.
+
+19.5 RADAR STATIONS
+
+These should monitor designated airspace or maritime areas within the simulation.
+
+19.6 CIVIL DEFENCE CENTRES
+
+These should coordinate emergency preparedness and public protection.
+
+19.7 DISASTER RELIEF WAREHOUSES
+
+These should store supplies for emergencies.
+
+19.8 EMERGENCY SHELTERS
+
+These should accommodate displaced residents during disasters.
+
+19.9 EVACUATION CENTRES
+
+These should support organised evacuation and temporary services.
+
+==================================================
+SECTION 20. ENVIRONMENTAL AND CLIMATE-RESILIENCE INFRASTRUCTURE
+
+20.1 AIR-QUALITY STATIONS
+
+These should measure air pollution.
+
+20.2 WATER-QUALITY STATIONS
+
+These should monitor water contamination.
+
+20.3 NOISE MONITORING STATIONS
+
+These should monitor environmental noise.
+
+20.4 SOIL RESTORATION FACILITIES
+
+These should help restore polluted or damaged land.
+
+20.5 WETLANDS
+
+Wetlands should support biodiversity and natural water management.
+
+20.6 FLOOD BARRIERS
+
+These should protect selected areas from flooding.
+
+20.7 LEVEES AND SEA WALLS
+
+These should protect riverbanks and coastal areas.
+
+20.8 RETENTION BASINS
+
+These should temporarily store stormwater.
+
+20.9 RAIN GARDENS
+
+These should absorb and filter rainwater.
+
+20.10 WILDLIFE CROSSINGS
+
+These should connect separated habitats.
+
+20.11 FORESTRY CENTRES
+
+These should support forest management and restoration.
+
+20.12 CLIMATE RESEARCH CENTRES
+
+These should monitor environmental trends and support climate resilience.
+
+==================================================
+SECTION 21. AGRICULTURAL INFRASTRUCTURE
+
+21.1 SMALL FAMILY FARMS
+
+These should provide limited agricultural production.
+
+21.2 LARGE CROP FARMS
+
+These should provide greater production using machinery and irrigation.
+
+21.3 RICE PADDIES
+
+These should represent water-intensive crop production in suitable climates.
+
+21.4 VEGETABLE FARMS
+
+These should supply food markets and processing facilities.
+
+21.5 FRUIT ORCHARDS
+
+These should produce fruit for markets and food industries.
+
+21.6 GREENHOUSES
+
+These should enable controlled-environment agriculture.
+
+21.7 HYDROPONIC FARMS
+
+These should represent advanced soil-free cultivation.
+
+21.8 LIVESTOCK FARMS
+
+These should produce livestock-related resources.
+
+21.9 DAIRY FACILITIES
+
+These should process milk and related products.
+
+21.10 POULTRY FARMS
+
+These should support egg and poultry production.
+
+21.11 FISH FARMS
+
+These should produce fish and aquatic food products.
+
+21.12 GRAIN SILOS
+
+These should store agricultural output.
+
+21.13 IRRIGATION NETWORKS
+
+These should distribute water to agricultural areas.
+
+21.14 AGRICULTURAL RESEARCH CENTRES
+
+These should improve agricultural productivity and unlock advanced farming methods.
+
+==================================================
+SECTION 22. REGIONAL INFRASTRUCTURE
+
+22.1 INTERCITY HIGHWAYS
+
+These should connect multiple settlements.
+
+22.2 REGIONAL RAILWAYS
+
+These should connect towns and cities.
+
+22.3 HIGH-SPEED RAILWAYS
+
+These should support fast intercity passenger travel.
+
+22.4 FREIGHT RAILWAYS
+
+These should move resources and goods between settlements.
+
+22.5 REGIONAL AIRPORTS
+
+These should provide domestic and regional air connections.
+
+22.6 INTERNATIONAL AIRPORTS
+
+These should connect the region to international destinations.
+
+22.7 COMMERCIAL SEAPORTS
+
+These should enable regional and international trade.
+
+22.8 REGIONAL POWER NETWORKS
+
+These should allow electricity sharing between connected settlements.
+
+22.9 REGIONAL WATER NETWORKS
+
+These should enable water transfer between settlements where geography and infrastructure permit.
+
+22.10 REGIONAL WASTE FACILITIES
+
+These should process waste from multiple municipalities.
+
+22.11 REGIONAL EMERGENCY SERVICES
+
+These should support large-scale emergency response across the region.
+
+==================================================
+SECTION 23. VISUAL SKIN SYSTEM
+
+Every infrastructure family should support different architectural styles.
+
+TRADITIONAL VILLAGE STYLE
+
+Use timber, stone, simple roofs, compact structures, traditional materials and small-scale architectural details.
+
+MEDIEVAL STYLE
+
+Use stone walls, towers, arches, narrow windows and historic decorative structures.
+
+EUROPEAN CLASSIC STYLE
+
+Use brick, tiled roofs, decorative facades, symmetrical designs and traditional street layouts.
+
+COLONIAL STYLE
+
+Use verandas, columns, symmetrical architecture and historically inspired public buildings.
+
+ART DECO STYLE
+
+Use geometric forms, elegant ornamentation and decorative facades.
+
+INDUSTRIAL STYLE
+
+Use steel, concrete, exposed machinery, pipes, chimneys, functional structures and large service yards.
+
+BRUTALIST STYLE
+
+Use heavy concrete, geometric structures and monumental public architecture.
+
+MODERN STYLE
+
+Use glass, steel, concrete, clean geometry and large windows.
+
+SCANDINAVIAN STYLE
+
+Use light timber, simple forms, natural colours and landscaping.
+
+JAPANESE STYLE
+
+Use compact architecture, clean rooflines, carefully arranged landscaping and detailed urban design.
+
+CHINESE MODERN STYLE
+
+Use large public spaces, modern towers, strong architectural symmetry and contemporary civic buildings.
+
+TROPICAL STYLE
+
+Use open structures, shaded areas, tropical plants and weather-resistant materials.
+
+MEDITERRANEAN STYLE
+
+Use stone, warm colours, terracotta roofs and coastal architecture.
+
+DESERT STYLE
+
+Use sandstone, shaded courtyards, heat-resistant construction and compact forms.
+
+ALPINE STYLE
+
+Use timber, stone, sloped roofs and mountain-inspired construction.
+
+FUTURISTIC STYLE
+
+Use advanced materials, smooth forms, integrated lighting and experimental architecture.
+
+ECO-FUTURISTIC STYLE
+
+Use green roofs, renewable energy, natural materials and integrated environmental systems.
+
+CYBERPUNK STYLE
+
+Use neon lighting, digital signs, dense architecture and dramatic night-time appearances.
+
+LUXURY STYLE
+
+Use premium stone, glass, landscaping, decorative lighting, fountains and carefully designed entrances.
+
+Skins should change visual appearance without automatically changing the infrastructure’s operational statistics.
+
+==================================================
+SECTION 24. VISUAL QUALITY AND PRESTIGE
+
+Every infrastructure building should have a visual quality classification independent of its functional capacity.
+
+PLAIN QUALITY
+
+Basic construction materials, simple architecture, limited landscaping and functional design.
+
+IMPROVED QUALITY
+
+Better materials, cleaner geometry, improved surroundings and more attractive lighting.
+
+PREMIUM QUALITY
+
+High-quality architecture, landscaping, decorative materials and polished presentation.
+
+ICONIC QUALITY
+
+Distinctive architectural design, landmark visibility, major public-space integration and strong city identity.
+
+FUTURISTIC QUALITY
+
+Advanced shapes, lighting, animation, specialised visual effects and experimental construction materials.
+
+A visually prestigious building should potentially increase tourism, district attractiveness and prestige, but should not automatically generate more electricity, treat more water or serve more patients.
+
+==================================================
+SECTION 25. UNIVERSAL FUNCTIONAL STATISTICS
+
+Each infrastructure building should have appropriate functional statistics.
+
+CONSTRUCTION COST
+
+The amount of money required to build the facility.
+
+MAINTENANCE COST
+
+The recurring expense required to keep the facility operational.
+
+CONSTRUCTION TIME
+
+The time required to complete construction.
+
+LAND FOOTPRINT
+
+The physical area occupied by the building and its required surrounding space.
+
+CAPACITY
+
+The number of people, vehicles, goods or units of output the facility can process.
+
+OUTPUT
+
+The quantity of resources or services the building produces.
+
+INPUT REQUIREMENTS
+
+The resources, utilities, workforce and materials required to operate it.
+
+SERVICE COVERAGE
+
+The geographical area or population it can serve.
+
+RELIABILITY
+
+The probability that the facility continues operating correctly.
+
+EFFICIENCY
+
+The relationship between useful output and consumed resources.
+
+POLLUTION
+
+The amount of environmental impact produced by operations.
+
+NOISE
+
+The amount of sound disturbance produced.
+
+SAFETY
+
+The facility’s operational safety characteristics.
+
+TECHNOLOGY REQUIREMENTS
+
+The technologies required to unlock or improve the building.
+
+UPGRADE CAPACITY
+
+The number and type of improvements available.
+
+VISUAL QUALITY
+
+The architectural and decorative classification.
+
+PUBLIC IMPACT
+
+The effect on health, happiness, safety, employment, land value and accessibility.
+
+==================================================
+SECTION 26. INFRASTRUCTURE DEPENDENCIES
+
+Infrastructure should operate through a dependency system.
+
+An airport should require road or rail access, electricity, water, emergency services, staff and supporting logistics.
+
+A hospital should require electricity, water, sewage, waste handling, medical staff, road access, medical supplies and ambulance access.
+
+A power plant should require suitable fuel or environmental resources, operational staff, maintenance access and transmission connections.
+
+A factory should require materials, workers, electricity, water, transportation and storage.
+
+A railway station should require tracks, signalling, electricity where applicable, passenger access, maintenance and operating services.
+
+A water treatment plant should require a water source, electricity, treatment materials, personnel, storage and distribution connections.
+
+A fire station should require road access, staff, vehicles, fuel or charging, equipment and reliable communications.
+
+A university should require roads, electricity, water, sewage, staff, students, learning facilities and supporting services.
+
+Dependencies should be visible to the player through information panels and network overlays.
+
+A facility should explain exactly why it is underperforming.
+
+For example, a hospital should report that it has available beds but cannot operate at full capacity because of a staff shortage or unreliable electricity.
+
+==================================================
+SECTION 27. INFRASTRUCTURE FAILURE AND MAINTENANCE
+
+Infrastructure should gradually deteriorate without proper maintenance.
+
+Roads should develop potholes and surface damage.
+
+Bridges should require structural inspection.
+
+Power plants should require equipment maintenance.
+
+Water pipes should experience leaks.
+
+Sewage pipes should become blocked or damaged.
+
+Railway tracks should require repairs.
+
+Buses and trains should require servicing.
+
+Hospitals should require equipment replacement.
+
+Factories should require machine maintenance.
+
+Buildings should be affected by age, weather, usage, construction quality and maintenance funding.
+
+Failures should create consequences that depend on the facility.
+
+A broken transformer may disconnect several neighbourhoods.
+
+A damaged water pipe may reduce pressure.
+
+A blocked drain may cause local flooding.
+
+A closed railway line may increase road congestion.
+
+A factory breakdown may interrupt downstream supply chains.
+
+Maintenance should be a meaningful management decision rather than a decorative statistic.
+
+==================================================
+SECTION 28. INFRASTRUCTURE CONSTRUCTION AND UPGRADING
+
+Every facility should have a construction lifecycle.
+
+The player selects the building, places it, checks terrain and network access, confirms the construction cost and begins construction.
+
+Construction should consume time, money, labour and required materials.
+
+During construction, the facility should display a construction site with machinery, materials, scaffolding and workers.
+
+Once completed, the facility should become operational only after receiving required connections, staff and resources.
+
+Upgrades should be separate from visual skins.
+
+An upgrade may increase capacity, reduce maintenance costs, improve efficiency, add vehicles, improve coverage, increase reliability or unlock specialised services.
+
+Players should be able to renovate or change the building’s visual skin without necessarily changing its operational capacity.
+
+Some upgrades should require the facility to temporarily close or operate at reduced capacity.
+
+==================================================
+SECTION 29. INFRASTRUCTURE AND CITY GROWTH
+
+Infrastructure should influence where buildings develop.
+
+Road access should affect accessibility.
+
+Public transportation should increase the attractiveness of suitable areas.
+
+Reliable water and electricity should support residential and industrial growth.
+
+Hospitals and schools should influence neighbourhood desirability.
+
+Parks should improve nearby recreational access and potentially land value.
+
+Airports and ports should support regional trade and business development.
+
+Industrial facilities should create jobs but may generate pollution and noise.
+
+Infrastructure placement should have spatial consequences.
+
+A road near an industrial zone may increase commercial access but also increase noise.
+
+A metro station may increase accessibility and encourage density.
+
+A large landfill may reduce nearby residential attractiveness.
+
+A university may encourage offices, student housing and commercial services.
+
+==================================================
+SECTION 30. FINAL IMPLEMENTATION PRINCIPLES
+
+1. Every infrastructure category should contain several different facility types.
+2. Every major facility should have functional upgrades.
+3. Every suitable facility should have several visual skins.
+4. Functional capacity and visual prestige must be independent.
+5. Infrastructure should consume and produce resources realistically.
+6. Infrastructure should connect to networks instead of operating as isolated decorative objects.
+7. Facilities should have real maintenance requirements.
+8. Infrastructure should respond to population, demand, geography, climate and economic conditions.
+9. Transport facilities should influence travel time and accessibility.
+10. Utility networks should have physical capacity and connection constraints.
+11. Emergency facilities should respond to actual incidents.
+12. Healthcare and education should influence the population over time.
+13. Industrial facilities should participate in supply chains.
+14. Environmental facilities should influence pollution and ecological health.
+15. Regional infrastructure should connect multiple settlements.
+16. Infrastructure should support different architectural styles, historical periods, climate regions and technology eras.
+17. The game should allow small beautiful towns, industrial cities, modern metropolitan cities, eco-cities, historic cities and futuristic megacities.
+18. Every facility should provide understandable information about its performance and problems.
+19. The player should be able to compare facilities before construction or upgrading.
+20. Infrastructure should create meaningful decisions involving cost, capacity, efficiency, appearance, reliability, land use and environmental consequences.
+
+FINAL GOAL
+
+Create a complete, interconnected infrastructure simulation in which every road, bridge, station, power plant, pipeline, treatment facility, school, hospital, factory, park, airport, port and public building has a meaningful purpose.
+
+The city should evolve from a small settlement into a complex metropolitan or regional system through the gradual construction, connection, improvement and management of infrastructure.
+
+The player should have extensive freedom to choose infrastructure capacity, architectural style, technology, visual appearance, location and specialisation while managing the actual consequences of those choices.
+
+The result should be a city-building system with extensive infrastructure variety, deep simulation, meaningful progression, detailed visual customisation and interconnected urban systems.

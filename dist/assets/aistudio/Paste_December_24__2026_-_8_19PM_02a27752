@@ -1,0 +1,2225 @@
+EXTREME EXPANSION PACK: ADVANCED CITY-BUILDING, ECONOMIC, INFRASTRUCTURE, SOCIETY AND WORLD SIMULATION
+
+56. COMPLETE BUILDING INTELLIGENCE SYSTEM
+
+Every building must behave like an individual operational entity.
+
+Do not treat buildings as static objects with a single function.
+
+Every building should have its own internal simulation.
+
+56.1 Building identity
+
+Each building should have:
+
+* Unique building ID.
+* Building name.
+* Building category.
+* Building subtype.
+* Construction date.
+* Age.
+* Current level.
+* Upgrade history.
+* Owner.
+* Operating organisation.
+* District.
+* Location.
+* Footprint.
+* Height.
+* Condition.
+* Operational status.
+* Maximum capacity.
+* Actual occupancy.
+* Current market value.
+* Construction value.
+* Maintenance requirements.
+* Historical performance.
+
+56.2 Building operational states
+
+A building can exist in different states:
+
+1. Planned.
+2. Awaiting construction.
+3. Under construction.
+4. Completed.
+5. Operational.
+6. Partially operational.
+7. Temporarily closed.
+8. Under maintenance.
+9. Damaged.
+10. Financially distressed.
+11. Abandoned.
+12. Condemned.
+13. Demolished.
+
+Transitions between states must have logical conditions.
+
+For example, a factory may transition from operational to partially operational when electricity becomes insufficient.
+
+It may become temporarily closed if its essential raw materials are unavailable.
+
+56.3 Internal building accounting
+
+Every commercial and industrial building should maintain:
+
+* Revenue.
+* Expenses.
+* Salaries.
+* Electricity costs.
+* Water costs.
+* Maintenance costs.
+* Material expenses.
+* Taxes.
+* Inventory value.
+* Debt, if applicable.
+* Profit.
+* Loss.
+* Cash reserves.
+
+Calculate profitability using actual economic activity.
+
+Do not generate artificial income merely because a building exists.
+
+56.4 Building condition
+
+Building condition should change based on:
+
+* Age.
+* Weather exposure.
+* Construction quality.
+* Maintenance.
+* Usage.
+* Structural damage.
+* Pollution.
+* Accidents.
+
+Condition should affect:
+
+* Operational efficiency.
+* Utility consumption.
+* Safety.
+* Maintenance expenses.
+* Market value.
+* Building attractiveness.
+* Failure probability.
+
+56.5 Building lifecycle
+
+A building should have a complete lifecycle:
+
+Land acquisition → planning → construction → occupation → operation → maintenance → upgrades → deterioration → renovation or redevelopment.
+
+Buildings should also be able to change use where zoning and structural constraints permit.
+
+For example, an outdated office building might be converted into residential apartments.
+
+Such conversions should require investment, construction work and appropriate infrastructure.
+
+⸻
+
+57. ADVANCED HOUSEHOLD LIFE SIMULATION
+
+Create a more sophisticated household model.
+
+Households should not simply exist to increase population.
+
+They should represent the social and economic life of the city.
+
+57.1 Household composition
+
+Support:
+
+* Single-person households.
+* Couples.
+* Families.
+* Families with children.
+* Multigenerational households.
+* Student households.
+* Retired households.
+* Shared accommodation.
+* Temporary residents.
+
+57.2 Individual resident characteristics
+
+Each resident may have:
+
+* Age.
+* Education.
+* Occupation.
+* Salary.
+* Wealth.
+* Health.
+* Skills.
+* Employment history.
+* Housing situation.
+* Family relationships.
+* Daily schedule.
+* Consumption preferences.
+* Travel preferences.
+* Leisure preferences.
+
+Avoid simulating unnecessary personal information when it has no gameplay purpose.
+
+57.3 Daily routines
+
+Create daily schedules.
+
+Example:
+
+A working adult may:
+
+1. Wake up.
+2. Prepare food.
+3. Leave home.
+4. Walk to a bus stop.
+5. Travel to work.
+6. Work for several hours.
+7. Take a lunch break.
+8. Purchase food.
+9. Finish work.
+10. Visit a shop.
+11. Travel home.
+12. Spend leisure time.
+13. Sleep.
+
+A student may travel to school instead.
+
+An elderly resident may have a different schedule.
+
+Businesses, schools and transport services should react to these patterns.
+
+57.4 Household budget
+
+Every household should have an income and expense model.
+
+Income may include:
+
+* Salaries.
+* Business earnings.
+* Pensions.
+* Benefits.
+* Investment income.
+
+Expenses may include:
+
+* Rent.
+* Mortgage payments.
+* Food.
+* Electricity.
+* Water.
+* Transportation.
+* Healthcare.
+* Education.
+* Clothing.
+* Entertainment.
+* Taxes.
+* Savings.
+
+Households should have a limited budget.
+
+If housing costs become excessive, they may reduce discretionary spending or seek cheaper accommodation.
+
+57.5 Household financial conditions
+
+Support:
+
+* Financial stability.
+* Savings.
+* Debt.
+* Housing affordability.
+* Financial stress.
+* Disposable income.
+* Purchasing power.
+
+Financial problems should influence consumer spending, migration and housing demand.
+
+57.6 Household preferences
+
+Different households should value different things.
+
+Some may prioritise:
+
+* Short commutes.
+* Low rent.
+* Good schools.
+* Parks.
+* Shopping.
+* Entertainment.
+* Quiet neighbourhoods.
+* Low pollution.
+* Public transport.
+* Private vehicle access.
+
+Use weighted preferences rather than making every household behave identically.
+
+⸻
+
+58. COMPLETE REAL ESTATE AND HOUSING MARKET
+
+Implement a housing market with supply, demand, prices, ownership and affordability.
+
+58.1 Housing types
+
+Support:
+
+* Rental apartments.
+* Owned apartments.
+* Detached houses.
+* Townhouses.
+* Luxury houses.
+* Affordable housing.
+* Public housing.
+* Student accommodation.
+* Mixed-use housing.
+
+58.2 Property values
+
+Calculate property values using:
+
+* Land value.
+* Building quality.
+* Building age.
+* Floor area.
+* Location.
+* Accessibility.
+* Nearby services.
+* Pollution.
+* Safety.
+* Market demand.
+* Neighbourhood reputation.
+
+58.3 Housing prices
+
+Housing prices should respond to:
+
+* Available housing.
+* Household income.
+* Population growth.
+* Construction.
+* Interest rates.
+* Land availability.
+* Demand by wealth category.
+* Migration.
+* Neighbourhood attractiveness.
+
+58.4 Rental market
+
+Landlords may:
+
+* Set rents.
+* Maintain properties.
+* Upgrade properties.
+* Respond to demand.
+* Experience vacancies.
+* Face financial losses.
+
+Tenants should compare rent, quality, location and accessibility.
+
+58.5 Housing shortages
+
+If demand exceeds supply:
+
+* Rents may rise.
+* Property prices may rise.
+* Household affordability may fall.
+* Homelessness or overcrowding may increase if those mechanics are enabled.
+* Workers may live farther from employment.
+* Commuting may increase.
+
+58.6 Housing oversupply
+
+Excess construction may result in:
+
+* Vacancies.
+* Reduced rental income.
+* Falling property values.
+* Financial losses.
+* Construction-sector slowdown.
+
+58.7 Gentrification and displacement
+
+Neighbourhood improvement may increase property values and rents.
+
+Some existing residents may no longer afford their homes.
+
+This should create a genuine planning trade-off between investment, neighbourhood quality and affordability.
+
+⸻
+
+59. ADVANCED URBAN PLANNING AND CITY MORPHOLOGY
+
+Make the city’s physical structure meaningful.
+
+59.1 Urban patterns
+
+Support different development models:
+
+* Grid cities.
+* Organic street layouts.
+* Radial cities.
+* Linear cities.
+* Compact cities.
+* Suburban development.
+* Transit-oriented development.
+* Mixed-use centres.
+* Industrial corridors.
+* Waterfront development.
+* Satellite towns.
+
+59.2 Density
+
+Calculate:
+
+* Population density.
+* Building density.
+* Employment density.
+* Floor-area ratio.
+* Land-use intensity.
+* Road-space allocation.
+* Open-space availability.
+
+Density should affect service requirements, land use, congestion and infrastructure costs.
+
+59.3 Urban sprawl
+
+Low-density expansion should require more:
+
+* Roads.
+* Utility networks.
+* Maintenance.
+* Travel.
+* Public-service coverage.
+
+Compact development should use infrastructure more efficiently but may increase local demand and require better capacity management.
+
+59.4 City centres
+
+Central districts should potentially attract:
+
+* Offices.
+* Commercial development.
+* Public institutions.
+* Entertainment.
+* High-density residential development.
+
+However, central areas should also face:
+
+* Higher land costs.
+* Congestion.
+* Limited space.
+* Competition between land uses.
+
+59.5 Urban redevelopment
+
+Allow:
+
+* Demolition.
+* Rezoning.
+* Reconstruction.
+* Land assembly.
+* Brownfield redevelopment.
+* Historic preservation.
+* Density changes.
+
+Old districts should not have to remain permanently unchanged.
+
+⸻
+
+60. ADVANCED ROAD ENGINEERING
+
+Roads must have engineering characteristics beyond simple capacity.
+
+60.1 Road construction
+
+Road construction should require:
+
+* Land.
+* Construction materials.
+* Money.
+* Construction time.
+* Terrain suitability.
+* Connection planning.
+
+60.2 Road quality
+
+Track:
+
+* Surface quality.
+* Structural condition.
+* Drainage.
+* Width.
+* Lane count.
+* Speed limit.
+* Design capacity.
+* Actual utilisation.
+* Maintenance status.
+
+60.3 Road deterioration
+
+Road condition should decline through:
+
+* Vehicle traffic.
+* Heavy freight.
+* Weather.
+* Flooding.
+* Poor construction.
+* Lack of maintenance.
+
+60.4 Vehicle classification
+
+Different vehicles should affect road capacity and wear differently.
+
+For example:
+
+* Heavy trucks consume more road capacity.
+* Buses transport many passengers.
+* Emergency vehicles require priority access.
+* Bicycles need suitable infrastructure.
+* Pedestrians require safe crossings.
+
+60.5 Advanced traffic engineering
+
+Include:
+
+* Signal timing.
+* Turning lanes.
+* Lane merging.
+* Queue formation.
+* Junction capacity.
+* Road bottlenecks.
+* Traffic priority.
+* Bus lanes.
+* Freight restrictions.
+* Speed management.
+
+60.6 Traffic incidents
+
+Support:
+
+* Accidents.
+* Road closures.
+* Construction zones.
+* Vehicle breakdowns.
+* Emergency blockages.
+
+These incidents should cause rerouting and temporary congestion.
+
+60.7 Traffic management
+
+Provide tools for:
+
+* One-way systems.
+* Traffic lights.
+* Speed limits.
+* Road hierarchy.
+* Vehicle restrictions.
+* Parking regulations.
+* Pedestrian-only zones.
+* Freight routing.
+
+⸻
+
+61. PARKING AND VEHICLE OWNERSHIP
+
+Add a dedicated parking simulation.
+
+61.1 Vehicle ownership
+
+Households may own:
+
+* No vehicle.
+* One car.
+* Multiple cars.
+* Motorcycles.
+* Bicycles.
+
+Ownership should depend on income, location, accessibility and preferences.
+
+61.2 Parking infrastructure
+
+Include:
+
+* Street parking.
+* Parking garages.
+* Surface parking.
+* Residential parking.
+* Commercial parking.
+* Park-and-ride facilities.
+
+61.3 Parking demand
+
+Parking demand should depend on:
+
+* Destination.
+* Time.
+* Available spaces.
+* Parking prices.
+* Public transport availability.
+* Household vehicle ownership.
+
+61.4 Parking consequences
+
+Insufficient parking may:
+
+* Increase search time.
+* Increase illegal parking.
+* Reduce commercial convenience.
+* Cause congestion.
+
+Excessive parking may:
+
+* Consume valuable land.
+* Reduce walkability.
+* Encourage vehicle dependence.
+
+⸻
+
+62. COMPLETE FREIGHT AND LOGISTICS MANAGEMENT
+
+Treat logistics as its own major simulation.
+
+62.1 Freight contracts
+
+Allow businesses to create supply contracts.
+
+A contract should define:
+
+* Supplier.
+* Customer.
+* Resource.
+* Quantity.
+* Price.
+* Delivery frequency.
+* Delivery deadline.
+* Transport method.
+* Contract duration.
+
+62.2 Delivery scheduling
+
+Deliveries should account for:
+
+* Inventory.
+* Distance.
+* Vehicle availability.
+* Road conditions.
+* Congestion.
+* Loading capacity.
+* Delivery time windows.
+
+62.3 Distribution centres
+
+Create regional and local distribution centres.
+
+They should manage:
+
+* Incoming deliveries.
+* Sorting.
+* Storage.
+* Outgoing deliveries.
+* Inventory turnover.
+* Vehicle loading.
+* Delivery scheduling.
+
+62.4 Supply-chain disruptions
+
+Possible disruptions:
+
+* Factory shutdown.
+* Road closure.
+* Port congestion.
+* Fuel shortage.
+* Labour shortage.
+* Warehouse failure.
+* Trade interruption.
+
+Disruptions should propagate through dependent industries.
+
+62.5 Just-in-time and stockpiling
+
+Businesses may use different inventory strategies.
+
+Just-in-time operations reduce storage costs but increase vulnerability.
+
+Large inventories provide security but consume capital and warehouse space.
+
+⸻
+
+63. ADVANCED POWER GRID ENGINEERING
+
+Model electricity as a network with real capacity constraints.
+
+63.1 Grid topology
+
+Include:
+
+* Generators.
+* Transformers.
+* Substations.
+* Transmission lines.
+* Distribution lines.
+* Consumers.
+* Storage.
+
+63.2 Grid properties
+
+Track:
+
+* Generation capacity.
+* Actual generation.
+* Demand.
+* Transmission capacity.
+* Distribution capacity.
+* Network losses.
+* Reserve capacity.
+* Reliability.
+
+63.3 Demand forecasting
+
+Forecast electricity demand using:
+
+* Population.
+* Weather.
+* Industrial schedules.
+* Commercial opening hours.
+* Seasonal patterns.
+* Time of day.
+
+63.4 Grid failure
+
+Support:
+
+* Generator failure.
+* Transformer failure.
+* Line damage.
+* Overload.
+* Maintenance outages.
+* Weather damage.
+
+63.5 Load shedding
+
+If electricity becomes insufficient, the city may apply configurable priorities.
+
+Critical facilities should receive protection where possible.
+
+Non-critical consumption may be reduced.
+
+63.6 Energy markets
+
+Allow different generation facilities to compete economically.
+
+Include:
+
+* Fuel prices.
+* Generation costs.
+* Electricity demand.
+* Operating efficiency.
+* Renewable availability.
+* Storage arbitrage.
+
+Do not require a full real-world electricity-market model if it would be disproportionate to gameplay, but preserve its essential economic relationships.
+
+⸻
+
+64. ADVANCED WATER ENGINEERING
+
+Create a complete water-management network.
+
+64.1 Water sources
+
+Support:
+
+* Rivers.
+* Lakes.
+* Reservoirs.
+* Groundwater.
+* Rainwater collection.
+* Desalination.
+* Imported water.
+
+64.2 Water infrastructure
+
+Include:
+
+* Intakes.
+* Pumps.
+* Treatment facilities.
+* Storage tanks.
+* Water towers.
+* Distribution pipes.
+* Pressure regulators.
+* Leak detection.
+
+64.3 Water network calculations
+
+Track:
+
+* Flow.
+* Pressure.
+* Capacity.
+* Leakage.
+* Storage.
+* Quality.
+* Demand.
+* Pumping energy.
+
+64.4 Water shortages
+
+Shortages may arise from:
+
+* Drought.
+* Excessive consumption.
+* Insufficient treatment.
+* Pipe failures.
+* Pump failures.
+* Low reservoir levels.
+* Contamination.
+
+64.5 Water conservation
+
+Allow:
+
+* Water-efficient buildings.
+* Industrial recycling.
+* Rainwater harvesting.
+* Irrigation controls.
+* Leak reduction.
+* Wastewater reuse.
+
+⸻
+
+65. COMPLETE STORMWATER AND DRAINAGE SYSTEM
+
+Keep stormwater separate from ordinary sewage.
+
+Include:
+
+* Surface drainage.
+* Storm drains.
+* Culverts.
+* Retention ponds.
+* Detention basins.
+* Flood barriers.
+* Drainage channels.
+* Pumping facilities.
+* Permeable surfaces.
+
+Rainfall should interact with:
+
+* Terrain.
+* Soil absorption.
+* Impervious surfaces.
+* Vegetation.
+* Drainage capacity.
+* River levels.
+
+65.1 Flooding
+
+Flood risk should increase when:
+
+* Rainfall exceeds drainage capacity.
+* Rivers overflow.
+* Reservoirs become full.
+* Drainage systems fail.
+* Buildings occupy floodplains.
+
+65.2 Flood consequences
+
+Flooding may damage:
+
+* Buildings.
+* Roads.
+* Electrical networks.
+* Water facilities.
+* Sewage systems.
+* Industrial facilities.
+* Agricultural land.
+
+65.3 Flood prevention
+
+Provide:
+
+* Flood walls.
+* Retention basins.
+* Wetlands.
+* Green roofs.
+* Permeable pavement.
+* Improved drainage.
+* River management.
+
+⸻
+
+66. ADVANCED AGRICULTURE AND FOOD ECONOMY
+
+Create an agricultural economy with real production constraints.
+
+66.1 Agricultural properties
+
+Each farm should consider:
+
+* Soil fertility.
+* Soil moisture.
+* Climate.
+* Crop type.
+* Season.
+* Irrigation.
+* Fertiliser.
+* Labour.
+* Machinery.
+* Pest pressure.
+* Harvest capacity.
+
+66.2 Crop types
+
+Support:
+
+* Wheat.
+* Rice.
+* Corn.
+* Vegetables.
+* Fruits.
+* Cotton.
+* Sugarcane.
+* Oilseeds.
+* Other configurable crops.
+
+66.3 Agricultural lifecycle
+
+Prepare land → plant → grow → maintain → harvest → store → process → distribute.
+
+66.4 Livestock
+
+Support:
+
+* Cattle.
+* Poultry.
+* Pigs.
+* Sheep.
+* Dairy.
+* Meat production.
+* Animal feed.
+
+Livestock should consume feed and water.
+
+66.5 Food security
+
+Track:
+
+* Total food production.
+* Available food.
+* Imports.
+* Exports.
+* Storage.
+* Household demand.
+* Food affordability.
+* Spoilage.
+* Distribution access.
+
+A city should be able to survive without producing all its own food, but it should remain vulnerable to supply disruptions when it depends heavily on imports.
+
+⸻
+
+67. COMPLETE MANUFACTURING AND INDUSTRIAL MANAGEMENT
+
+Expand industry beyond simple input/output production.
+
+67.1 Factory internal systems
+
+Each factory may contain:
+
+* Production lines.
+* Machines.
+* Workers.
+* Supervisors.
+* Storage.
+* Loading areas.
+* Quality control.
+* Maintenance.
+* Waste processing.
+
+67.2 Production efficiency
+
+Efficiency should depend on:
+
+* Machine condition.
+* Employee skill.
+* Workforce availability.
+* Energy reliability.
+* Material quality.
+* Production planning.
+* Factory technology.
+
+67.3 Product quality
+
+Finished products may have:
+
+* Quality grade.
+* Production cost.
+* Brand value.
+* Reliability.
+* Market demand.
+
+67.4 Industrial specialisation
+
+Allow districts to specialise.
+
+Examples:
+
+* Textile production.
+* Automotive manufacturing.
+* Electronics.
+* Food processing.
+* Heavy engineering.
+* Pharmaceuticals.
+* Logistics.
+* Renewable energy.
+
+67.5 Industrial clustering
+
+Nearby compatible businesses may benefit from:
+
+* Shared suppliers.
+* Shared labour markets.
+* Specialised services.
+* Knowledge transfer.
+* Better logistics.
+
+However, excessive clustering may create:
+
+* Congestion.
+* Pollution.
+* Land shortages.
+* Competition for workers.
+
+⸻
+
+68. ADVANCED BUSINESS AND CORPORATE SIMULATION
+
+Businesses should be independent economic entities.
+
+68.1 Business identity
+
+Each business should have:
+
+* Business ID.
+* Industry.
+* Ownership.
+* Financial status.
+* Workforce.
+* Production capacity.
+* Product catalogue.
+* Reputation.
+* Market share.
+* Supplier relationships.
+
+68.2 Business lifecycle
+
+A business may:
+
+* Be founded.
+* Hire workers.
+* Expand.
+* Purchase equipment.
+* Increase production.
+* Open branches.
+* Lose customers.
+* Become unprofitable.
+* Receive investment.
+* Downsize.
+* Close.
+
+68.3 Competition
+
+Businesses should compete for:
+
+* Customers.
+* Workers.
+* Land.
+* Materials.
+* Transport capacity.
+* Investment.
+
+68.4 Entrepreneurship
+
+Allow new businesses to emerge when market conditions support them.
+
+For example:
+
+Population growth and insufficient grocery capacity may create an opportunity for a new supermarket.
+
+68.5 Corporate investment
+
+Businesses may invest in:
+
+* Better machinery.
+* Larger buildings.
+* Automation.
+* Research.
+* Storage.
+* Energy efficiency.
+* New locations.
+
+⸻
+
+69. FINANCIAL SYSTEM AND INVESTMENT
+
+Add deeper financial mechanics.
+
+69.1 Interest rates
+
+Interest rates should affect:
+
+* Business borrowing.
+* Housing mortgages.
+* Construction.
+* Investment.
+* Consumer spending.
+* Government debt.
+
+69.2 Loans
+
+Loans should contain:
+
+* Principal.
+* Interest.
+* Repayment period.
+* Payment schedule.
+* Collateral where applicable.
+* Default conditions.
+
+69.3 Investment
+
+Allow investment in:
+
+* Businesses.
+* Infrastructure.
+* Real estate.
+* Energy.
+* Transportation.
+* Research.
+
+69.4 Economic cycles
+
+Support configurable economic cycles:
+
+* Expansion.
+* Boom.
+* Slowdown.
+* Recession.
+* Recovery.
+
+Cycles should influence employment, demand, business profits and government finances.
+
+69.5 Financial risk
+
+Avoid guaranteed profitability.
+
+Investment should involve risk and uncertainty.
+
+⸻
+
+70. MUNICIPAL GOVERNMENT AND ADMINISTRATION
+
+Develop the government as an operational institution.
+
+70.1 Government departments
+
+Include:
+
+* Finance.
+* Transport.
+* Water.
+* Energy.
+* Housing.
+* Education.
+* Healthcare.
+* Environment.
+* Public safety.
+* Urban planning.
+* Waste management.
+
+70.2 Administrative capacity
+
+Government departments should have:
+
+* Employees.
+* Operating budgets.
+* Administrative efficiency.
+* Workload.
+* Service targets.
+
+70.3 Public projects
+
+Create project-management mechanics.
+
+Projects may require:
+
+* Planning.
+* Land acquisition.
+* Funding.
+* Materials.
+* Contractors.
+* Construction time.
+* Permits.
+
+70.4 Public opinion
+
+Residents may respond to:
+
+* Taxes.
+* Service quality.
+* Housing affordability.
+* Public investment.
+* Pollution.
+* Traffic.
+* Safety.
+* Government performance.
+
+70.5 Policy trade-offs
+
+Policies should have both intended and unintended consequences.
+
+The player should be able to compare possible outcomes before implementing a policy.
+
+⸻
+
+71. DISTRICT AND NEIGHBOURHOOD IDENTITY
+
+Create districts that are more than visual boundaries.
+
+Each district should have its own statistics and identity.
+
+71.1 District properties
+
+Track:
+
+* Population.
+* Households.
+* Employment.
+* Average income.
+* Housing prices.
+* Land value.
+* Education.
+* Health.
+* Happiness.
+* Crime.
+* Pollution.
+* Traffic.
+* Utility demand.
+* Service coverage.
+* Commercial activity.
+* Industrial activity.
+
+71.2 District types
+
+Examples:
+
+* Downtown.
+* Residential.
+* Suburban.
+* Industrial.
+* Commercial.
+* Financial.
+* Educational.
+* Cultural.
+* Tourism.
+* Agricultural.
+* Logistics.
+
+71.3 District specialisation
+
+The player should be able to designate districts.
+
+Specialisation should influence incentives and development, not force every building into a predetermined layout.
+
+71.4 District comparison
+
+Provide historical and current comparisons.
+
+Identify:
+
+* Fast-growing districts.
+* Declining districts.
+* Highly profitable districts.
+* Underserved districts.
+* Congested districts.
+* Environmentally stressed districts.
+
+⸻
+
+72. SOCIAL INEQUALITY AND COMMUNITY DEVELOPMENT
+
+Model differences in access and opportunity without making every household identical.
+
+Track:
+
+* Income distribution.
+* Housing affordability.
+* Employment access.
+* Education access.
+* Healthcare access.
+* Transport access.
+* Environmental exposure.
+
+72.1 Social mobility
+
+Education, employment and business opportunities should allow households to improve their economic position over time.
+
+72.2 Community facilities
+
+Support:
+
+* Community centres.
+* Libraries.
+* Public spaces.
+* Sports facilities.
+* Youth facilities.
+* Senior centres.
+
+72.3 Unequal service access
+
+Two neighbourhoods may have the same physical distance from a hospital but different effective access due to road connectivity, capacity or transportation availability.
+
+72.4 Social policies
+
+Include:
+
+* Affordable housing.
+* Public transport subsidies.
+* Education support.
+* Healthcare access.
+* Employment training.
+* Community investment.
+
+Policies should have measurable outcomes and costs.
+
+⸻
+
+73. CRIME, SECURITY AND URBAN DESIGN
+
+Develop a more comprehensive safety simulation.
+
+73.1 Crime categories
+
+Use broad configurable categories such as:
+
+* Theft.
+* Property damage.
+* Business crime.
+* Vehicle-related crime.
+* Public disorder.
+
+73.2 Crime influences
+
+Consider:
+
+* Economic stress.
+* Employment.
+* Environmental conditions.
+* Urban design.
+* Lighting.
+* Accessibility.
+* Community facilities.
+* Public safety resources.
+
+Do not use a simplistic formula that equates poverty with criminality.
+
+73.3 Policing
+
+Track:
+
+* Patrol coverage.
+* Response times.
+* Investigation capacity.
+* Workforce.
+* Equipment.
+* Operating budget.
+
+73.4 Safety design
+
+Street lighting, active public spaces, accessible streets and well-maintained areas may contribute to perceived safety.
+
+⸻
+
+74. FIRE RISK AND BUILDING SAFETY ENGINEERING
+
+Create building-level fire risk.
+
+Factors:
+
+* Building materials.
+* Building age.
+* Electrical condition.
+* Industrial hazards.
+* Occupancy.
+* Maintenance.
+* Weather.
+* Nearby hazards.
+
+74.1 Fire spread
+
+Fire spread should consider:
+
+* Distance.
+* Wind.
+* Building materials.
+* Density.
+* Fire barriers.
+* Available water.
+* Response time.
+
+74.2 Prevention
+
+Allow:
+
+* Fire-resistant materials.
+* Sprinklers.
+* Fire alarms.
+* Safety inspections.
+* Firebreaks.
+* Emergency access.
+
+74.3 Recovery
+
+Buildings may require:
+
+* Inspection.
+* Repair.
+* Demolition.
+* Reconstruction.
+* Compensation.
+
+⸻
+
+75. HEALTH, EPIDEMICS AND PUBLIC HEALTH
+
+Create a public-health simulation.
+
+75.1 Health influences
+
+Include:
+
+* Air quality.
+* Water quality.
+* Sanitation.
+* Healthcare access.
+* Housing conditions.
+* Nutrition.
+* Age.
+* Workplace conditions.
+* Environmental exposure.
+
+75.2 Disease simulation
+
+If implemented, disease transmission should be configurable and abstract enough to remain understandable.
+
+Track:
+
+* Cases.
+* Healthcare demand.
+* Hospital capacity.
+* Public-health response.
+* Economic disruption.
+
+75.3 Public-health interventions
+
+Allow:
+
+* Improved sanitation.
+* Clean water.
+* Healthcare investment.
+* Public-health education.
+* Emergency preparedness.
+
+⸻
+
+76. TOURISM, EVENTS AND VISITOR ECONOMY
+
+Create a dynamic visitor economy.
+
+76.1 Visitor types
+
+Support:
+
+* Business visitors.
+* Tourists.
+* Day visitors.
+* Event visitors.
+* Regional visitors.
+
+76.2 Attractions
+
+Different attractions should appeal to different visitor groups.
+
+76.3 Events
+
+Include:
+
+* Concerts.
+* Sports competitions.
+* Festivals.
+* Conferences.
+* Cultural events.
+* Trade exhibitions.
+
+76.4 Event impacts
+
+Events should create:
+
+* Temporary visitor increases.
+* Hotel demand.
+* Restaurant demand.
+* Transit demand.
+* Traffic.
+* Security requirements.
+* Revenue.
+
+⸻
+
+77. WEATHER, SEASONS AND CLIMATE CHANGE
+
+Expand the climate model.
+
+77.1 Seasonal cycles
+
+Seasons should influence:
+
+* Heating.
+* Cooling.
+* Agriculture.
+* Tourism.
+* Water availability.
+* Electricity.
+* Construction.
+* Road maintenance.
+
+77.2 Climate adaptation
+
+Long-term environmental changes may increase:
+
+* Heat risk.
+* Flood risk.
+* Drought risk.
+* Infrastructure stress.
+
+77.3 Adaptation investments
+
+Allow:
+
+* Green roofs.
+* Tree planting.
+* Flood protection.
+* Water storage.
+* Cooling centres.
+* Energy-efficient buildings.
+* Climate-resilient infrastructure.
+
+77.4 Environmental history
+
+Keep historical records of:
+
+* Temperature.
+* Rainfall.
+* Emissions.
+* Pollution.
+* Water reserves.
+* Green space.
+
+⸻
+
+78. NATURAL ECOSYSTEMS AND BIODIVERSITY
+
+The environment must contain functioning natural systems.
+
+Include:
+
+* Forests.
+* Grasslands.
+* Wetlands.
+* Rivers.
+* Lakes.
+* Coastal habitats.
+* Wildlife habitats.
+* Biodiversity corridors.
+
+78.1 Ecosystem health
+
+Track:
+
+* Habitat area.
+* Habitat quality.
+* Fragmentation.
+* Water quality.
+* Soil health.
+* Vegetation.
+* Species diversity.
+
+78.2 Urban ecology
+
+Urban development should influence:
+
+* Tree coverage.
+* Wildlife habitats.
+* Heat absorption.
+* Stormwater.
+* Air quality.
+
+78.3 Conservation
+
+Allow protected areas and ecological restoration.
+
+Conservation may restrict development but improve long-term environmental resilience.
+
+⸻
+
+79. RESOURCE SCARCITY AND NATURAL RESOURCE MANAGEMENT
+
+Resources should have meaningful availability.
+
+79.1 Resource deposits
+
+Each deposit should have:
+
+* Location.
+* Quantity.
+* Quality.
+* Extraction rate.
+* Accessibility.
+* Extraction cost.
+
+79.2 Resource depletion
+
+Mining and extraction should reduce deposits where appropriate.
+
+79.3 Resource recycling
+
+Allow recycled resources to substitute for some primary inputs.
+
+79.4 Resource efficiency
+
+Technology and better production methods should reduce resource consumption.
+
+79.5 Strategic resources
+
+Certain resources may be critical for advanced industry.
+
+Shortages should encourage:
+
+* Imports.
+* Recycling.
+* Alternative materials.
+* New technologies.
+* Industrial specialisation changes.
+
+⸻
+
+80. COMMUNICATIONS AND DIGITAL INFRASTRUCTURE
+
+Add modern communications infrastructure.
+
+Include:
+
+* Telephone networks.
+* Mobile towers.
+* Broadband.
+* Fibre-optic networks.
+* Data centres.
+* Internet exchanges.
+* Communication infrastructure.
+
+These should support:
+
+* Business efficiency.
+* Digital services.
+* Education.
+* Research.
+* Remote work.
+* Smart infrastructure.
+
+Digital infrastructure should require electricity, investment and maintenance.
+
+⸻
+
+81. SMART CITY TECHNOLOGY
+
+Allow technology-driven city management.
+
+Examples:
+
+* Smart traffic lights.
+* Intelligent power grids.
+* Water leak detection.
+* Automated waste collection.
+* Traffic monitoring.
+* Public transport optimisation.
+* Emergency dispatch systems.
+* Energy monitoring.
+
+These technologies should reduce operating costs or improve efficiency, but require investment and maintenance.
+
+⸻
+
+82. CONSTRUCTION INDUSTRY AND CONTRACTORS
+
+Create a dedicated construction sector.
+
+82.1 Construction companies
+
+Companies should require:
+
+* Workers.
+* Vehicles.
+* Machinery.
+* Construction materials.
+* Operating capital.
+
+82.2 Construction capacity
+
+Too many simultaneous projects may exceed available contractor capacity.
+
+This can increase construction time and costs.
+
+82.3 Construction demand
+
+Infrastructure expansion should create jobs and demand for materials.
+
+82.4 Construction supply chains
+
+Construction firms should purchase actual resources from the market or city production system.
+
+⸻
+
+83. LAND OWNERSHIP AND DEVELOPMENT RIGHTS
+
+Support:
+
+* Public land.
+* Private land.
+* Industrial property.
+* Agricultural property.
+* Residential property.
+* Commercial property.
+
+Allow land acquisition and sale where appropriate.
+
+Land prices should depend on market conditions.
+
+Zoning restrictions and development rights should influence investment.
+
+⸻
+
+84. ADVANCED PROGRESSION AND TECHNOLOGY TREE
+
+Build an extensive technology and development tree.
+
+Technology branches:
+
+1. Energy.
+2. Transportation.
+3. Construction.
+4. Manufacturing.
+5. Agriculture.
+6. Healthcare.
+7. Education.
+8. Environmental management.
+9. Communications.
+10. Automation.
+11. Logistics.
+12. Urban planning.
+
+Technologies should have prerequisites.
+
+For example:
+
+Advanced automated manufacturing may require:
+
+* Higher education.
+* Research facilities.
+* Reliable electricity.
+* Industrial development.
+* Capital investment.
+
+Research should provide meaningful strategic advantages rather than only increasing numbers.
+
+⸻
+
+85. SCENARIO GENERATION AND DYNAMIC WORLD EVENTS
+
+Create a configurable world-event system.
+
+Possible events:
+
+* Major employer opens.
+* Major employer closes.
+* New trade opportunity.
+* Resource shortage.
+* Transport disruption.
+* Economic boom.
+* Economic recession.
+* Tourist influx.
+* Agricultural failure.
+* Infrastructure failure.
+* Natural disaster.
+* Technological breakthrough.
+
+Events should affect the simulation through actual systems.
+
+For example, a major employer opening should create jobs, increase commuting, generate demand for housing and attract commercial businesses.
+
+⸻
+
+86. ADVANCED INFORMATION AND ANALYTICS
+
+Provide a city intelligence dashboard.
+
+86.1 Historical statistics
+
+Track:
+
+* Population over time.
+* Population by wealth.
+* Employment.
+* Income.
+* Housing prices.
+* Land value.
+* Traffic.
+* Electricity.
+* Water.
+* Pollution.
+* Production.
+* Exports.
+* Imports.
+* Government finances.
+
+86.2 Forecasting
+
+Allow projections based on current conditions.
+
+Examples:
+
+* Expected electricity demand.
+* Housing demand.
+* Population growth.
+* Water shortages.
+* Budget balance.
+* Traffic pressure.
+
+Forecasts should show assumptions and uncertainty.
+
+86.3 Causal explanations
+
+Whenever a major metric changes, explain the main contributing factors.
+
+For example:
+
+Population growth slowed because:
+
+* Housing supply is insufficient.
+* Rental prices increased.
+* Employment opportunities are limited.
+* Utility capacity is insufficient.
+
+Provide a breakdown rather than an unexplained score.
+
+⸻
+
+87. ADVANCED AI DECISION-MAKING
+
+Implement separate decision systems for different actors.
+
+Households
+
+Evaluate:
+
+* Housing.
+* Employment.
+* Affordability.
+* Services.
+* Travel.
+* Personal preferences.
+
+Businesses
+
+Evaluate:
+
+* Profitability.
+* Suppliers.
+* Demand.
+* Labour.
+* Costs.
+* Expansion opportunities.
+
+Government
+
+Evaluate:
+
+* Budget.
+* Infrastructure.
+* Public needs.
+* Development priorities.
+* Long-term risks.
+
+Transport agents
+
+Evaluate:
+
+* Destination.
+* Route.
+* Travel time.
+* Congestion.
+* Cost.
+
+Emergency services
+
+Evaluate:
+
+* Priority.
+* Distance.
+* Availability.
+* Response time.
+* Access.
+
+AI should be understandable, configurable and computationally efficient.
+
+⸻
+
+88. SYSTEM INTERACTION AND CAUSAL DEPENDENCY ENGINE
+
+This section is mandatory.
+
+Build a system that explicitly defines how simulation systems interact.
+
+Every major system should declare:
+
+* Inputs.
+* Outputs.
+* Dependencies.
+* Update frequency.
+* Events generated.
+* Systems affected.
+* Failure conditions.
+* Recovery conditions.
+
+88.1 Example: Residential building
+
+Inputs:
+
+* Land.
+* Construction materials.
+* Money.
+* Road access.
+* Electricity.
+* Water.
+* Sewage.
+* Housing demand.
+
+Outputs:
+
+* Housing capacity.
+* Population.
+* Utility consumption.
+* Waste generation.
+* Tax revenue.
+* Traffic demand.
+* Commercial demand.
+
+Affected systems:
+
+* Population.
+* Infrastructure.
+* Economy.
+* Transportation.
+* Government.
+* Environment.
+* Land value.
+
+88.2 Example: Factory
+
+Inputs:
+
+* Raw materials.
+* Electricity.
+* Water.
+* Employees.
+* Machinery.
+* Money.
+* Logistics access.
+
+Outputs:
+
+* Finished goods.
+* Employment.
+* Taxes.
+* Pollution.
+* Waste.
+* Transport demand.
+
+Affected systems:
+
+* Markets.
+* Warehouses.
+* Businesses.
+* Population.
+* Transportation.
+* Environment.
+* Government.
+
+88.3 Example: Hospital
+
+Inputs:
+
+* Employees.
+* Electricity.
+* Water.
+* Medical equipment.
+* Supplies.
+* Funding.
+* Transport accessibility.
+
+Outputs:
+
+* Healthcare capacity.
+* Treated patients.
+* Employment.
+* Operating costs.
+* Medical waste.
+
+Affected systems:
+
+* Population.
+* Health.
+* Employment.
+* Government.
+* Logistics.
+* Utilities.
+
+88.4 Dependency validation
+
+The engine must identify:
+
+* Missing dependencies.
+* Circular dependencies.
+* Impossible resource requirements.
+* Invalid production recipes.
+* Unreachable buildings.
+* Disconnected networks.
+* Unstable feedback loops.
+
+88.5 Explainability
+
+Allow developers and players to inspect why an output changed.
+
+Example:
+
+Factory production fell by 30%.
+
+Breakdown:
+
+* 15% reduction from missing materials.
+* 10% reduction from electricity shortage.
+* 5% reduction from unavailable workers.
+
+Use actual calculated contributions rather than arbitrary explanations.
+
+⸻
+
+89. EMERGENT CITY BEHAVIOUR
+
+Design systems to produce unexpected but logical outcomes.
+
+Examples:
+
+1. A new industrial district attracts workers.
+2. More workers create housing demand.
+3. Housing construction increases material demand.
+4. Construction increases truck traffic.
+5. Traffic slows industrial deliveries.
+6. Industrial output falls.
+7. Businesses receive fewer products.
+8. Business revenue decreases.
+9. Government tax income changes.
+10. The player must improve logistics or redistribute development.
+
+Another example:
+
+1. A park improves neighbourhood attractiveness.
+2. Housing demand increases.
+3. Property prices rise.
+4. Existing residents experience higher costs.
+5. New development occurs.
+6. Population density increases.
+7. Traffic and service demand rise.
+8. The player must expand infrastructure.
+
+The simulation must support these feedback loops naturally.
+
+⸻
+
+90. ADVANCED ECONOMIC BALANCING AND ANTI-EXPLOIT SYSTEMS
+
+Implement automated balancing checks.
+
+Detect:
+
+* Infinite production loops.
+* Infinite resource creation.
+* Unbounded cash generation.
+* Artificially profitable trade loops.
+* Unlimited service coverage.
+* Zero-cost maintenance.
+* Exploitable building upgrades.
+* Unintended resource duplication.
+* Population growth without adequate capacity.
+
+Use economic sinks and sources that are logically justified.
+
+Every resource should have a traceable source and destination.
+
+⸻
+
+91. COMPLETE TESTING MATRIX
+
+For every system, test:
+
+* Normal operation.
+* Low capacity.
+* High capacity.
+* Complete shortage.
+* Network disconnection.
+* Sudden failure.
+* Recovery.
+* Long-term operation.
+* Maximum supported scale.
+* Save/load.
+* Interactions with other systems.
+
+Run simulations under different conditions.
+
+Do not assume that a system works merely because its isolated test passes.
+
+⸻
+
+92. ADDITIONAL DEVELOPMENT REQUIREMENTS
+
+92.1 Maintain a system registry
+
+Document every system, its state, dependencies and implementation status.
+
+92.2 Maintain a building registry
+
+Document every building type, including:
+
+* Cost.
+* Footprint.
+* Capacity.
+* Resource requirements.
+* Production.
+* Maintenance.
+* Dependencies.
+* Upgrades.
+* Environmental effects.
+
+92.3 Maintain a resource registry
+
+Every resource should define:
+
+* Resource ID.
+* Category.
+* Unit.
+* Storage behaviour.
+* Source.
+* Consumers.
+* Production recipes.
+* Market properties.
+* Transport requirements.
+
+92.4 Maintain a formula registry
+
+All significant calculations should be documented and configurable.
+
+92.5 Maintain a balance configuration
+
+Keep balance values separate from core code.
+
+92.6 Maintain automated simulation scenarios
+
+Automatically test different cities and economic conditions.
+
+92.7 Maintain development documentation
+
+Keep architecture, dependencies, known limitations and completed features updated.
+
+⸻
+
+93. FINAL EXPANDED DESIGN PHILOSOPHY
+
+The game must simulate the relationships between:
+
+* Geography.
+* Land.
+* Buildings.
+* Construction.
+* Population.
+* Households.
+* Employment.
+* Education.
+* Housing.
+* Real estate.
+* Businesses.
+* Industries.
+* Agriculture.
+* Resources.
+* Production.
+* Markets.
+* Storage.
+* Logistics.
+* Transportation.
+* Electricity.
+* Water.
+* Sewage.
+* Drainage.
+* Waste.
+* Healthcare.
+* Public safety.
+* Government.
+* Finance.
+* Taxation.
+* Environment.
+* Weather.
+* Climate.
+* Tourism.
+* Technology.
+* Communications.
+* Research.
+* Social development.
+* Urban planning.
+* Natural disasters.
+
+Every system should affect other systems when there is a logical relationship.
+
+However, do not connect systems artificially.
+
+A relationship must have a clear causal explanation.
+
+The simulation should distinguish between:
+
+* Direct effects.
+* Indirect effects.
+* Delayed effects.
+* Long-term effects.
+* Spatial effects.
+* Economic effects.
+* Environmental effects.
+* Behavioural effects.
+
+The player must be able to understand the consequences of decisions while still discovering emergent behaviour.
+
+The final objective is to create a sophisticated, scalable, original city simulation in which an entire city can function as an interconnected artificial society.
+
+Do not prioritise the quantity of buildings over the quality of simulation.
+
+Do not prioritise the quantity of systems over their meaningful interconnections.
+
+Do not prioritise visual complexity over functional depth.
+
+Build a city where everything has a reason to exist, everything consumes or produces something when appropriate, everything has constraints, everything changes over time, and every important action has consequences.
