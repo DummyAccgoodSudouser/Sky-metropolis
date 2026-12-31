@@ -10,7 +10,7 @@ export default function GlbInterior({ type, seed, classic, onReady, onTap, child
   type: string; seed: number; classic: boolean; onReady: (found: boolean) => void;
   onTap: () => void; children: React.ReactNode;
 }) {
-  const rooms = roomsFor(useCatalog(), type);
+  const rooms = roomsFor(useCatalog() ?? [], type);
   const file = rooms.length ? rooms[seed % rooms.length] : undefined;
   const fit = useFitted(useModel(file), 7, 4.5);
   const warm = useRef<THREE.PointLight>(null);
